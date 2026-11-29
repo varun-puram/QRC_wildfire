@@ -1,0 +1,244 @@
+h=1 baselines: {'Persistence': 1.1257, 'Climatology': 1.4446, 'Linear (no memory)': 1.0795, 'Ridge-AR(14)': 1.0282, 'GBM (14 lags)': 0.9874, 'MLP (14 lags)': 1.1897}
+h=3 baselines: {'Persistence': 1.396, 'Climatology': 1.4446, 'Linear (no memory)': 1.2263, 'Ridge-AR(14)': 1.2214, 'GBM (14 lags)': 1.2042, 'MLP (14 lags)': 1.392}
+h=7 baselines: {'Persistence': 1.5586, 'Climatology': 1.4446, 'Linear (no memory)': 1.2732, 'Ridge-AR(14)': 1.2872, 'GBM (14 lags)': 1.3603, 'MLP (14 lags)': 1.7217}
+best ESN {'rho': 0.3, 'leak': 0.6, 's_in': 0.5, 'val_rmse': 1.0090343384329685}
+  [qrc] qrc_8_4_M4_g0.7854_tau0.5_s0.5_seed0_p0.0_ml0.npy 38.0s
+  qrc tune 0.785 0.5 0.5 1.0458
+  [qrc] qrc_8_4_M4_g0.7854_tau0.5_s1.0_seed0_p0.0_ml0.npy 39.2s
+  qrc tune 0.785 0.5 1.0 1.0431
+  [qrc] qrc_8_4_M4_g0.7854_tau1.0_s0.5_seed0_p0.0_ml0.npy 39.6s
+  qrc tune 0.785 1.0 0.5 1.0347
+  [qrc] qrc_8_4_M4_g0.7854_tau1.0_s1.0_seed0_p0.0_ml0.npy 39.7s
+  qrc tune 0.785 1.0 1.0 1.0161
+  [qrc] qrc_8_4_M4_g0.7854_tau2.0_s0.5_seed0_p0.0_ml0.npy 39.1s
+  qrc tune 0.785 2.0 0.5 1.0344
+  [qrc] qrc_8_4_M4_g0.7854_tau2.0_s1.0_seed0_p0.0_ml0.npy 38.5s
+  qrc tune 0.785 2.0 1.0 1.0182
+  [qrc] qrc_8_4_M4_g1.5708_tau0.5_s0.5_seed0_p0.0_ml0.npy 39.5s
+  qrc tune 1.571 0.5 0.5 1.024
+  [qrc] qrc_8_4_M4_g1.5708_tau0.5_s1.0_seed0_p0.0_ml0.npy 37.5s
+  qrc tune 1.571 0.5 1.0 1.0309
+  [qrc] qrc_8_4_M4_g1.5708_tau1.0_s0.5_seed0_p0.0_ml0.npy 38.0s
+  qrc tune 1.571 1.0 0.5 1.0338
+  [qrc] qrc_8_4_M4_g1.5708_tau1.0_s1.0_seed0_p0.0_ml0.npy 38.0s
+  qrc tune 1.571 1.0 1.0 1.029
+  [qrc] qrc_8_4_M4_g1.5708_tau2.0_s0.5_seed0_p0.0_ml0.npy 39.5s
+  qrc tune 1.571 2.0 0.5 1.0259
+  [qrc] qrc_8_4_M4_g1.5708_tau2.0_s1.0_seed0_p0.0_ml0.npy 37.6s
+  qrc tune 1.571 2.0 1.0 1.0178
+  [qrc] qrc_8_4_M4_g2.3562_tau0.5_s0.5_seed0_p0.0_ml0.npy 40.0s
+  qrc tune 2.356 0.5 0.5 1.0243
+  [qrc] qrc_8_4_M4_g2.3562_tau0.5_s1.0_seed0_p0.0_ml0.npy 38.0s
+  qrc tune 2.356 0.5 1.0 1.0269
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s0.5_seed0_p0.0_ml0.npy 36.8s
+  qrc tune 2.356 1.0 0.5 1.0323
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed0_p0.0_ml0.npy 39.7s
+  qrc tune 2.356 1.0 1.0 1.0118
+  [qrc] qrc_8_4_M4_g2.3562_tau2.0_s0.5_seed0_p0.0_ml0.npy 39.0s
+  qrc tune 2.356 2.0 0.5 1.0317
+  [qrc] qrc_8_4_M4_g2.3562_tau2.0_s1.0_seed0_p0.0_ml0.npy 38.2s
+  qrc tune 2.356 2.0 1.0 1.0312
+best QRC {'g': 2.356194490192345, 'tau': 1.0, 's_in': 1.0, 'val_rmse': 1.0118259735980226}
+ESN-64 {1: (0.9877, 0.0075, 0.7185), 3: (1.1934, 0.0258, 0.5676), 7: (1.2707, 0.003, 0.3885)}
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 3000 iteration(s) (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT
+
+Increase the number of iterations to improve the convergence (max_iter=3000).
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+ESN-256 {1: (0.9832, 0.0052, 0.7228), 3: (1.1537, 0.0019, 0.5759), 7: (1.2643, 0.0009, 0.3487)}
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed1_p0.0_ml0.npy 39.2s
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed2_p0.0_ml0.npy 38.6s
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed3_p0.0_ml0.npy 38.4s
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed4_p0.0_ml0.npy 39.1s
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed5_p0.0_ml0.npy 39.6s
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed6_p0.0_ml0.npy 39.8s
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed7_p0.0_ml0.npy 37.2s
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed8_p0.0_ml0.npy 36.9s
+  [qrc] qrc_8_4_M4_g2.3562_tau1.0_s1.0_seed9_p0.0_ml0.npy 38.3s
+HA-QRC (8+4) {1: (0.9932, 0.0079, 0.7249), 3: (1.1954, 0.032, 0.602), 7: (1.2749, 0.0101, 0.4574)}
+DM {1: {'QRC_vs_ESN64': (0.14574979072615327, 0.8841189137050876), 'QRC_vs_ESN256': (0.2210911008719257, 0.825021499291231), 'per_seed_pvalues_QRC_vs_ESN64': [0.6372133563374724, 0.5925708587859471, 0.4695261398780086, 0.23158800299808457, 0.08177005142191818, 0.8323461535984293, 0.8667322074458321, 0.1637753902508019, 0.12972962209984562, 0.6658301864561003]}, 3: {'QRC_vs_ESN64': (0.16566506243918003, 0.8684205421997195), 'QRC_vs_ESN256': (1.6706278602650033, 0.09479520597217839), 'per_seed_pvalues_QRC_vs_ESN64': [0.006821106758449602, 0.7222382504730267, 0.1751497126058661, 0.11060084353629707, 0.02268337186763003, 0.0006310089909402627, 0.14778384347918916, 0.16408676183533677, 0.017462508430751367, 0.8367378797650733]}, 7: {'QRC_vs_ESN64': (0.0488761337157618, 0.9610180086608422), 'QRC_vs_ESN256': (0.48922826366598166, 0.6246801017710759), 'per_seed_pvalues_QRC_vs_ESN64': [0.13464312063155637, 0.9817651186862226, 0.1141542029353162, 0.7055881091557124, 0.9627693628105212, 0.09640402955949967, 0.2823282332439321, 0.7717032226074731, 0.6667393248407769, 0.5736705895588075]}}
+done main
