@@ -1,0 +1,43 @@
+{
+  "firms_raw_detections": 196039,
+  "firms_in_window": 194851,
+  "after_confidence_filter": 182612,
+  "masked_static_cells": 284,
+  "masked_persistent_cells": 346,
+  "after_static_mask": 146126,
+  "after_california_clip": 125081,
+  "unique_fire_cell_days": 36896,
+  "clusters_total": 14224,
+  "clusters_wildfire": 2335,
+  "share_cells_in_wildfire_clusters": 0.5967584562012143,
+  "stations_used": 37,
+  "stations_per_region": {
+    "South": 18,
+    "Central": 11,
+    "North": 8
+  },
+  "weather_missing_after_fill": 0,
+  "calfire_records": 901,
+  "calfire_wildfires_in_ca": 890,
+  "calfire_wildfires_in_window": 786,
+  "n_days": 721,
+  "rows": 2163,
+  "split_days": {
+    "test": 182,
+    "train": 419,
+    "val": 120
+  },
+  "wf_cells_per_region_total": {
+    "Central": 6286.0,
+    "North": 10133.0,
+    "South": 5599.0
+  },
+  "wf_active_day_share": {
+    "Central": 0.523,
+    "North": 0.584,
+    "South": 0.327
+  },
+  "calfire_100ac_ignitions_in_overlap": 194,
+  "share_100ac_ignitions_with_firms_wf_within_3d": 0.9278350515463918,
+  "spearman_wfcells_vs_cfacres_weekly": 0.3011197959719905
+}

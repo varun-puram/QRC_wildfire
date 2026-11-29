@@ -1,0 +1,38 @@
+station,name,latitude,longitude,elevation,sregion
+69007,Fort Ord / Blanco,36.6815,-121.7617,42.0,Central
+69015,Twentynine Palms / Sunfair Heights,34.2962,-116.1622,625.0,South
+71D38,Santa Monica Municipal Airport,34.0158,-118.4514,53.0,South
+72281,"El Centro, Naval Air Facility",32.8167,-115.65,-13.0,South
+72286,Riverside / March Air Force Base,33.9,-117.25,469.0,South
+72288,Burbank-Glendale-Pasadena,34.2,-118.3667,236.0,South
+72290,San Diego International Airport,32.7333,-117.1833,5.0,South
+72293,MCAS Miramar,32.8667,-117.15,146.0,South
+72295,Los Angeles Airport,33.9333,-118.3833,38.0,South
+72297,Long Beach Airport,33.8167,-118.15,17.0,South
+72380,Needles / Parker Junction,34.7663,-114.6233,300.0,South
+72381,Edwards Air Force Base,34.9167,-117.9,702.0,South
+72382,Palmdale Prod Flight Plant,34.6333,-118.0833,775.0,South
+72383,Sandberg,34.75,-118.7167,1379.0,South
+72384,Bakersfield Meadows Field,35.4333,-119.05,155.0,South
+72389,Fresno Air Terminal,36.7833,-119.7167,101.0,Central
+72391,"Nawcwpns Point Mugu, Ca",34.1167,-119.1167,4.0,South
+72392,Santa Barbara / La Patera,34.4262,-119.8415,4.0,South
+72393,"Lompoc, Vandenberg Air Force Base",34.7167,-120.5667,112.0,South
+72394,Santa Maria Public Airport,34.9,-120.4667,79.0,South
+72480,Bishop Airport,37.3667,-118.3667,1256.0,Central
+72481,Merced / Castle Air Force Base,37.3667,-120.5667,57.0,Central
+72482,Leisure Town,38.36,-121.94,34.0,Central
+72483,Sacramento Executive Airport,38.5,-121.5,6.0,North
+72492,Stockton Metropolitan Airport,37.9,-121.2333,9.0,Central
+72493,Metro Oakland International  Airport,37.7167,-122.2333,2.0,Central
+72494,San Francisco Airport,37.6167,-122.3667,3.0,Central
+72497,Chico,39.7954,-121.8584,73.0,North
+72584,Susanville / Johnstonville,40.3757,-120.5727,1265.0,North
+72585,Hayward / Russell City,37.6589,-122.1218,16.0,Central
+72591,Red Bluff Municipal Airport,40.15,-122.25,106.0,North
+72592,Redding Municipal Airport,40.5,-122.2833,153.0,North
+72593,Salinas / Spreckels Junction,36.6628,-121.6064,26.0,Central
+72594,Eureka,40.8,-124.1667,13.0,North
+72751,Beale Afb / Oroville Junction,39.4961,-121.6317,53.0,North
+74500,"Sheridan, Ca",39.0,-121.3333,0.0,North
+74505,Monterey / Pacific Grove Acres,36.6333,-121.9333,6.0,Central

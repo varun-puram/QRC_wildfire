@@ -1,0 +1,891 @@
+UniqueId,Name,start,County,AcresBurned,Latitude,Longitude,region,CalFireIncident
+8cd5adf0-00de-4f9c-9d5d-2637f7c0972e,Nob Fire,2023-04-26,San Bernardino,,34.293103,-117.565833,South,False
+a56115f1-5eca-4dc1-b576-cbeb67ed4b5b,66 Fire,2023-05-15,Riverside,127.0,33.569342,-116.092746,South,True
+372264df-a6df-41b0-91b1-6b1ed6547a11,Johnson Fire,2023-05-20,Riverside,,33.4626,-116.0614,South,False
+c2deabb9-7935-4a0a-8fba-4d4005e4bf1c,Point Fire,2023-05-21,Shasta,10.0,40.417676,-122.47542,North,True
+e44f5b6b-c6e6-461a-a9ab-d442e08de3ea,Ramona Fire,2023-05-22,Riverside,348.0,33.823424,-117.033714,South,True
+8b46c737-a036-4e58-9d8c-4de0b9879e68,Pistol Fire,2023-05-30,Fresno,123.0,36.9466,-119.6801,Central,True
+9f20e88a-c95e-494f-bc38-7708bac1b7a6,Sicard Fire,2023-05-30,Yuba,13.0,39.2349,-121.3475,North,True
+4511ebf3-f3d7-4c2d-9299-ec8ff974582e,Orange Fire,2023-06-01,Fresno,108.0,36.678,-119.2971,Central,True
+cc8b9e35-5e0f-48e0-81da-15fab9bfaee2,Panoche Fire,2023-06-03,Fresno,65.0,36.7536,-120.8991,Central,True
+a788f3ff-73ff-49e0-b65c-95bbb851df2e,Valley Fire,2023-06-03,Tulare,135.0,36.0322,-118.8582,Central,True
+bbfed8a2-9c91-4e38-92cd-374d6fdee02a,Range Fire,2023-06-04,Monterey,72.0,36.4647,-121.3319,Central,True
+5907b233-4523-4bdf-aef2-e02c1f8c4d68,Rodeo Fire,2023-06-09,Fresno,15.0,36.70984,-119.304258,Central,True
+17f58280-2631-440e-9bca-cbdea1e5e373,Gulch Fire,2023-06-10,Mariposa,25.0,37.4404,-120.1499,Central,True
+c6d831a8-19e0-40a0-807c-26e542c8f43b,Geology Fire,2023-06-10,San Bernardino,1088.0,33.896,-116.0533,South,False
+7634b4c2-6a78-4aed-9e5b-d11c26faf384,Henderson Fire,2023-06-14,Lake,21.0,39.023,-122.7145,North,True
+7b626e88-ef6d-4669-b7b7-d36e0ecaaf14,Frank Fire,2023-06-15,Tehama,32.0,40.2869,-122.5955,North,True
+f37b0f27-4097-482c-a948-71c62940911e,Scott Fire,2023-06-15,Yuba,115.0,39.3256,-121.3686,North,True
+6b4212c5-b9c5-4813-9b45-50620406071e,Snell Fire,2023-06-16,Napa,103.0,38.6994,-122.4379,North,True
+8fd8a93e-1959-4382-9861-979a77194624,Wildcat Fire,2023-06-16,Fresno,,36.9351,-119.2043,Central,False
+c57a1ed5-5b24-41ed-aca4-703339726e05,Rocky Fire,2023-06-18,Tulare,141.0,36.3002,-119.0828,Central,True
+5bdb8a5f-58a5-4fb3-b1d3-5487a7acdc05,Slough Fire,2023-06-18,Fresno,640.0,36.5737,-120.188,Central,True
+4898fc42-90a5-4d10-8c7d-f21150e6f0c9,Black Wood Fire,2023-06-20,San Diego,37.0,32.734788,-116.34461,South,True
+03aa73f8-24a4-49f7-a634-a705d1632a21,Garbani Fire,2023-06-20,Riverside,43.0,33.656034,-117.201092,South,False
+bc067439-ea43-4ce0-b4ec-66d20bae7804,Viper Fire,2023-06-21,Riverside,25.0,33.984167,-117.138268,South,True
+d9778b37-9886-453d-a5ea-0772b1b33073,Harney Fire,2023-06-21,Tuolumne,37.0,37.8558452,-120.3728742,Central,False
+cdc613c3-c746-4f0d-b295-f15fc7e67277,Peoria Fire,2023-06-23,Yuba,59.0,39.258,-121.3801,North,True
+fa24f204-d45e-479f-8437-4ce009874df9,Balfour Fire,2023-06-25,Contra Costa,74.0,37.9143,-121.7676,Central,False
+417b7148-f644-4919-880f-8d529e1f8b95,Crane Fire,2023-06-27,Fresno,24.0,36.8675,-119.0137,Central,True
+1c823bea-8d80-4560-9888-91fe81366451,Juniper Fire,2023-06-27,Riverside,68.0,33.787329,-117.330286,South,True
+c56682cd-d6d6-47fe-bcaa-e0f77339f604,Nice Fire,2023-06-27,San Bernardino,90.0,34.0568,-117.0957,South,True
+7ee1424d-3aab-465e-9094-280e5cd5b83e,Champagne Fire ,2023-06-30,Kern,25.0,34.9516,-118.4252,South,True
+5d6d342e-3696-4de4-a730-a89de03df378,Gann Fire,2023-07-02,Calaveras,105.0,38.114444,-120.798285,Central,True
+c65b1fd8-47f9-4c0f-9512-a444137f9371,Whiskey Fire,2023-07-03,Madera,,37.193819,-119.46781,Central,False
+f20ef989-476d-4e60-8b32-b61d9f211e1a,Peter Fire,2023-07-03,Los Angeles,14.0,34.516944,-118.193056,South,True
+67943cd3-69db-40b5-ad6f-64eff64cbb1e,Roundup Fire,2023-07-04,San Bernardino,34.0,34.38695,-117.186767,South,True
+8c3a32c0-30c7-4837-94ef-cc27f9783df4,Bernasconi Fire,2023-07-04,Riverside,18.0,33.838928,-117.153554,South,True
+7452e778-443b-4a4d-8cfd-8972832332f2,Lincoln Fire,2023-07-05,Riverside,39.0,33.583941,-116.078906,South,True
+1c29b20c-8287-49e7-88da-a057174c5b25,Day Fire,2023-07-05,Riverside,56.0,33.837311,-117.278984,South,True
+155dba26-11cd-4f55-8cc5-09c93ce7155e,Frog Fire,2023-07-06,Riverside,33.0,33.479,-117.0575,South,False
+ef08a1c3-8626-4881-b25c-64b7a913d174,District Fire,2023-07-07,Kern,1044.0,34.8866,-118.9033,South,False
+efb46e4a-b101-41ab-9085-9121ccaf5232,Village Fire,2023-07-08,Riverside,,34.0204,-117.5072,South,False
+1d1c4ff0-544e-425a-b558-f5e3ca586bea,Park Fire,2023-07-09,San Diego,64.0,32.6003,-116.5836,South,True
+5fedc370-e53e-4751-b259-1f52dc429ab3,Vineyard Fire,2023-07-09,"Monterey, San Luis Obispo",392.0,35.8,-120.8169,Central,True
+93936963-a4c7-406a-9d8e-8ee11aa68e40,Rider Fire,2023-07-11,Riverside,12.0,33.8302,-117.2616,South,True
+13c0aa67-6f1a-4471-8f05-0d8810bd55e4,Carbon Fire,2023-07-11,Amador,58.0,38.43948,-120.98731,Central,True
+d2ced711-9481-45ca-9d1b-943352d05fac,Snake Fire,2023-07-11,Riverside,30.0,33.7505,-117.348,South,True
+a62c68f5-5a19-4dec-87f5-215a97726276,Spring Fire,2023-07-11,Riverside,35.0,33.9364,-117.124,South,True
+9d067cfd-3688-464f-916f-95cb7793169b,Liberty Fire,2023-07-11,Amador,71.0,38.2387,-121.0089,Central,True
+d8c6de46-8d1b-4e04-b3fe-c9212ce92fd3,Avocado Fire,2023-07-12,Riverside,10.0,33.505725,-117.300098,South,True
+bbd4db04-faef-41c7-9422-ee1393ca1b1f,Pulsar Fire,2023-07-13,Riverside,12.0,33.821929,-117.068009,South,True
+e8f155bc-20c6-4344-b5dc-69ce1d0b8613,Highland Fire,2023-07-14,Riverside,105.0,33.907342,-116.946498,South,True
+472e88dd-7121-4fb6-825c-91af4d5ed373,Rabbit Fire,2023-07-14,Riverside,8283.0,33.889467,-117.070916,South,True
+e013877e-7837-435f-8bb1-692b68a37f8e,Gavilan Fire,2023-07-15,Riverside,301.0,33.817004,-117.358124,South,True
+b57f434d-f307-4055-b47b-e49337374dd9,Lodoga Fire,2023-07-16,Colusa,22.0,39.2694,-122.466,North,True
+471a442e-3c6c-49d3-a1da-c6539336f975,Stony Fire,2023-07-18,Glenn,89.0,39.6685,-122.5259,North,True
+33f3bc95-bab6-445a-95d0-58b7cd247431,Juniper Fire,2023-07-18,Fresno,15.0,36.1132,-120.5689,Central,True
+eb2196cc-8ecb-49f6-ae21-a832da54a663,Reche Fire,2023-07-14,Riverside,437.0,33.9835,-117.2169,South,True
+8e5b1375-7f14-4731-aa73-86e5db2e7f70,Idria Fire,2023-07-19,San Benito,296.0,36.490487,-120.801732,Central,True
+4882ca86-e46f-429b-bc3c-194654bfb01f,Oak Fire,2023-07-19,Riverside,137.0,34.0182,-117.4261,South,True
+3501b740-d8be-4b0b-a0c8-cf6c923ee810,Wonder Fire,2023-07-24,Shasta,162.0,40.7316228,-122.3232056,North,True
+9e60d69f-373a-45db-b23f-cebb88b82aaf,Long Fire,2023-07-25,Fresno,33.0,36.6932792,-119.1521739,Central,True
+44518f29-7ba2-45c1-b6f6-13e3556ee941,Victor Fire,2023-07-25,Los Angeles,70.0,34.356691,-118.507954,South,False
+287f3a55-d3a6-4273-ad3c-c66910a12cb9,Agua Fire,2023-07-25,Los Angeles,421.0,34.438333,-118.326389,South,False
+6401556e-3e19-467b-8c26-af4a20864672,Turkey Fire,2023-07-26,Butte,65.0,39.446994,-121.399989,North,True
+9140903a-8dd4-45f9-aac7-70921d3f1948,Bonny Fire,2023-07-27,Riverside,2322.0,33.4769,-116.7247,South,True
+6444fb86-d180-4a36-98fe-e2959a14965d,Sunset Fire,2023-07-27,Riverside,103.0,33.9372,-116.9081,South,True
+3e418d3a-f64b-48cf-9a0a-f6f893ddf75c,Scodie Fire,2023-07-28,Kern,20.0,35.6967,-118.2148,Central,True
+09e1c7bf-e40b-4843-b245-917cb162130b,Flynn Fire,2023-07-29,Alameda,80.0,37.7356,-121.6065,Central,True
+6550e4e3-ef7f-4ebd-87ca-4a4244fdffd2,Shell Fire,2023-07-30,San Luis Obispo,100.0,35.458459,-120.334625,South,True
+44335201-1bda-408e-8bed-ec84b650c770,York Fire,2023-08-01,San Bernardino,93078.0,35.191889,-115.317389,South,False
+1df129dd-265c-450d-a605-b46d82ca0436,Haberkern Fire,2023-08-01,Kern,35.0,36.7611111,-119.988888,Central,False
+5b23e547-15ae-4b24-a9dd-6d8a8298c0cd,Beale Fire,2023-08-01,Kern,61.0,35.403564,-120.181725,South,False
+55585f3b-648c-476d-bccb-e2939fd1a670,Nuevo Fire,2023-08-01,Riverside,20.0,33.7995,-117.11938,South,True
+e9755bce-f853-4b18-82b7-cdf0921d62a5,RV Fire,2023-08-01,Merced,29.0,36.9648,-120.8839,Central,True
+29d92f74-bbef-483e-9cf5-4f45aa82a8ba,East Fire ,2023-08-01,Kern,1540.0,35.490591,-118.875657,South,False
+e595da7d-9cd4-48a3-9b11-5363cfd066e1,Almond Fire,2023-08-02,Riverside,95.0,33.91436,-116.76111,South,True
+08b36383-406f-49a5-bf71-0c629c3c0010,Stanley Fire,2023-08-02,Riverside,16.0,33.602019,-116.84334,South,False
+b76fe4cb-c4c1-423a-a62c-49a9686033c3,Clayton Fire,2023-08-03,Santa Clara,68.0,37.368648,-121.464716,Central,True
+3178236b-9195-40af-93c6-34e7d13f405a,Tecuya Fire,2023-08-02,Kern,,34.847129,-118.997325,South,False
+8ae10edc-77d0-4df3-a398-846bea7acac0,Ridge Fire,2023-08-04,Shasta,28.0,40.735974,-122.624538,North,False
+c19ca405-6810-4097-b078-13fa9a7a6119,Boulevard Fire,2023-08-04,Kern,88.0,35.0990626,-118.2951023,South,False
+128eaf5b-0947-44d0-9df9-fd7975d0fe9d,No Name Fire,2023-08-05,Kern,1120.0,35.78611,-117.8875,Central,True
+ac1b69c8-652d-428a-90eb-008eff0029d7,Almond Fire,2023-08-06,Kern,5229.0,35.614674,-119.835808,Central,True
+bdbc6903-5fea-4b29-9ddf-874bfd7174c8,Bunnie Fire,2023-08-09,San Diego,184.0,32.994676,-116.855731,South,True
+0a2ff66b-76bc-4671-9afe-a2023060b6d9,Rock Fire,2023-08-09,Riverside,500.0,33.871189,-117.150639,South,True
+4769737e-f0b5-48c0-9b39-90db40414a7d,Cemetery Fire,2023-08-09,Butte,68.0,39.377918,-121.68793,North,True
+954a9ca6-3863-4a6f-b22f-fc6bb6fcef6c,Dry Creek Complex,2023-08-10,Tulare,301.0,36.5323,-119.0113,Central,True
+21d01f9d-fc51-4a0a-88ca-06f934ea2cae,Hernandez Fire,2023-08-10,San Benito,75.0,36.4392121,-120.9783812,Central,True
+f739b56d-fda4-4689-9ced-2fd015afe169,Rinconada Fire,2023-08-11,San Luis Obispo,,35.0832,-120.0175,South,False
+2b5b710e-acec-4818-9d26-22062a75d793,Trotter,2023-08-14,Kern,52.0,35.1387962,-118.6027987,South,False
+db55b282-4079-4a2a-beb8-e85f42b0491b,Bitter Fire,2023-08-15,San Luis Obispo,693.0,35.4854,-120.0574,South,True
+c9ed4253-40dd-4388-8988-d832d313a728,SKU August Lightning Complex,2023-08-15,Siskiyou,884.0,41.2477,-121.5041,North,True
+47a47e9a-ab8a-4f4c-91fb-3504843cdf45,Deep Fire,2023-08-16,Trinity,4198.0,40.93686,-122.94871,North,False
+b552934b-98f7-48dd-bbd5-33e1caf89817,Slide 1 Fire,2023-08-16,Tehama,473.0,40.036944,-122.855,North,False
+d9e259d7-24d5-4e15-b9df-0c23fac25f9c,Smith River Complex,2023-08-15,Del Norte,95107.0,41.958269,-123.868447,North,False
+057328b4-b239-4e07-ba59-441522e6a47e,Highway Fire,2023-08-16,Nevada,,39.339386,-120.788152,North,False
+ffa56129-0d5e-4ec5-bfae-3440757d9deb,Cochrane Fire,2023-08-16,Santa Clara,72.0,37.18725,-121.67208,Central,True
+1c3481f5-3d33-40a2-8f24-5edbebc17d6c,Thirty Five Fire,2023-08-17,Glenn,109.0,39.6194,-122.3287,North,True
+243c4ae4-f7eb-44f4-b5e8-ff8c4baaccd5,Coyote Fire,2023-08-17,San Diego,466.0,32.6347,-116.6415,South,True
+2b9ad272-c3c1-4de1-870d-d35b1e383912,Happy Camp Complex,2023-08-16,Siskiyou,21725.0,41.777554,-123.045093,North,False
+5608557c-4576-40ac-8f63-a8f428d62117,South Fork Complex,2023-08-15,Trinity,3929.0,40.623606,-123.662677,North,False
+e3297f9e-f753-49b6-9cdf-78700edde34f,Plant Fire,2023-08-19,Santa Barbara,5464.0,34.9190169,-119.73328,South,False
+ad8025a3-0060-49db-a048-bce567ee0a57,SRF Lightning Complex,2023-08-20,Humboldt,50198.0,41.017222,-123.611167,North,False
+4adc26cb-281f-44ef-b6e2-f3509f1c03be,Creek Fire,2023-09-06,Lake,28.0,38.903333,-122.601667,North,True
+6d65a6f6-b12a-4ed9-94b9-7f90246c8615,Knoll Fire,2023-09-10,Calaveras,32.0,38.18291,-120.7942,Central,True
+81a42060-b157-40e7-bbb0-a9371a2435c3,Alta Fire,2023-09-12,Napa,14.0,38.3702,-122.1796,Central,False
+6c0acbd1-309a-4555-9161-3b757f38d2cc,Caliente Fire,2023-09-16,Kern,55.0,35.2674,-118.616,South,True
+f9914d6e-0e0d-49ea-a754-5b380ce3cdf0,Meadow Fire,2023-09-26,Riverside,23.0,33.753608,-117.279764,South,True
+c5c1319d-b98a-4b1e-ac51-65d2f1c2de6f,Green Fire,2023-10-06,San Luis Obispo,243.0,35.5421,-120.9739,Central,True
+a64fd824-e68a-43a8-bbeb-b153e0c752d6,Grade Fire,2023-10-06,Santa Barbara,,34.5423,-120.1959,South,False
+28eb14f9-bffb-482a-bcec-fab0c149e6cb,Williams Fire,2023-10-06,Monterey,44.0,36.0295,-121.07148,Central,True
+8cb88028-9b7f-49a9-be2d-6d81c7e06193,Wiley Fire,2023-10-07,Solano,36.0,38.265241,-121.981732,Central,False
+f145f362-b7fb-45e3-b98d-6583488db4f7,Avenales Fire,2023-10-12,San Luis Obispo,,35.2087,-120.1924,South,False
+8b16db9f-44f5-4559-b53f-8f01a916c91c,King Fire,2023-10-14,Madera,,37.2147,-119.3594,Central,False
+c577f6b5-b79e-4e61-b0da-f14fd1bc6dcd,Stanley Fire,2023-10-17,Riverside,5.0,33.592915,-116.857302,South,True
+e90b6420-76a9-424b-8e26-67422eadc6a0,Border 34 Fire,2023-10-29,San Diego,24.0,32.598,-116.9196,South,True
+de8dad71-4393-449f-874b-8a6ce378f5b6,Highland Fire,2023-10-30,Riverside,2487.0,33.438207,-116.82307,South,True
+87f3453c-ba4e-40dd-930d-c666ce049af1,Lizzie Fire,2023-10-30,San Luis Obispo,124.0,35.2808,-120.644,South,True
+1c646b82-e568-4051-a642-059744a09eab,Sun Fire,2023-11-09,Santa Barbara,211.0,34.55742,-120.32318,South,True
+0ad26a5e-a80c-4d00-a76a-a59c1b098e71,Midway Fire,2023-11-12,Kern,,35.15773,-119.58333,South,False
+f5489c15-8095-4a6a-a3c1-76f78cb9cb18,Lamb Fire,2023-11-14,Riverside,13.0,33.85008,-116.99867,South,True
+7deacf45-3e46-48fd-b0ba-fdd89f65d574,Manzanita Fire,2023-11-14,Riverside,15.0,33.839416,-117.003584,South,True
+b7cb31c5-bc13-4655-ada4-80d16a36437c,Adams Fire,2023-11-19,Riverside,36.0,33.809953,-116.246207,South,True
+db81cfd7-c6f7-4fb6-9127-8d30939fcde2,Sierra Fire,2023-11-20,Riverside,35.0,33.8438665,-117.46406,South,True
+6ebb5e9c-a73e-4685-8e58-2aa653e922f4,Sage Fire,2023-11-23,San Diego,39.0,32.723389,-116.891493,South,False
+d372cad1-7e39-4973-87fc-3e400acc081e,Border 38 Fire,2023-12-05,San Diego,13.0,32.5666,-116.7986,South,False
+a17adb99-eed2-4669-91b2-aecc302fdab9,Elm Fire,2023-12-09,Riverside,65.0,33.9007,-116.7635,South,True
+55e9dd9a-0f62-4f5c-b3e3-3d63c0bfedec,South Fire,2023-12-09,Ventura,2715.0,34.327,-118.9938,South,True
+93dec295-6159-4227-8b85-4ae3a7abe6bb,Pine Fire,2023-12-15,Kern,181.0,35.5593,-118.8696,Central,True
+91e89644-a6fc-4216-a9bb-b7f52e8d3093,Border 42 Fire,2023-12-21,San Diego,50.0,32.6036,-116.7718,South,True
+da0f58a2-b61c-4514-8439-c4ca4792718a,Palmas Fire,2024-02-20,Riverside,239.0,33.5103795,-115.82784,South,False
+c32fd360-9830-4ad1-9595-0b3a67257eba, Bryson Fire,2024-02-27,Monterey,11.0,35.81148,-121.084104,Central,True
+22229c97-8035-4ba8-b1a2-1965107977ed,Cartago Fire,2024-04-03,Inyo,104.0,36.316401,-118.026767,Central,False
+f7e0845c-7209-4a79-8368-7c8862383221,Marsh Fire,2024-04-12,Sacramento,,38.05686,-121.83332,Central,False
+0563714f-e479-41f8-a2b0-59cfacdeffe1,Gardner Fire,2024-04-12,Kern,241.0,35.153062,-119.39529,South,False
+df1a7e0d-7fc9-49af-be53-4e2d5b818411,Pendola Fire,2024-04-21,Yuba,18.0,39.494086,-121.070752,North,False
+3ea940e2-abab-41a3-b073-6aa3ce6f8f72,York Fire,2024-04-21,Kings,181.4,35.817759,-120.097738,Central,True
+ce64ef4a-565d-46db-b94c-b0436644cf7f,Refuge Fire,2024-04-26,Fresno,475.0,36.730979,-120.360998,Central,True
+deffd3c6-f488-48d9-8ec0-43cf23d26e44,Billy Fire,2024-04-30,Merced,12.0,37.020145,-120.99063,Central,True
+9aeb7f9d-3672-400d-ba4e-2b490220f78d,School Fire,2024-05-02,Kern,1479.0,35.04847,-119.33179,South,False
+b24e4e25-08ed-410b-87bc-4222a507158b,Dawn Fire,2024-05-04,Kern,12.8,34.9117,-118.23,South,False
+4aad6061-4f7d-4a62-b441-255a9c53b43e,Tram Fire,2024-05-04,Riverside,13.8,33.858369,-116.55819,South,False
+af6e0e0e-af49-4dbf-98c9-c36b1028eed7,Virginiatown Fire,2024-05-02,Placer,95.0,38.902253,-121.201005,North,False
+d9d67720-8b28-47d1-a05d-3033c70b73a3,Magnolia Fire,2024-05-07,Riverside,36.6,33.9208,-116.807061,South,True
+48e43173-82a0-4573-b842-06bec1d05ee5,Almond Fire,2024-05-07,Riverside,40.0,33.903392,-116.774124,South,False
+c4439647-cf64-4a5f-bec1-3a228d5249f2,Sherwood Fire,2024-05-10,Kern,353.0,35.7193,-118.9429,Central,False
+7f75a7b7-f2dc-4817-b321-bb570f6b4991,Dom Fire,2024-05-11,Fresno,23.8,36.362559,-120.340061,Central,True
+6605381c-d5d9-4dde-866b-ac56c51dccb1,Jayne Fire,2024-05-11,Fresno,40.0,36.137571,-120.192362,Central,False
+89242de3-daa9-449d-a350-36832b8579d7,Border 44 Fire,2024-05-11,San Diego,15.0,32.571374,-116.711161,South,True
+c137330e-e0b9-4d93-b22b-835a1fb547e7,Red Fire,2024-05-11,San Bernardino,148.0,35.388107,-117.601135,South,False
+3ee4788b-f658-415c-879a-a11f00d10d77,National Fire,2024-05-12,San Bernardino,80.0,34.602884,-117.339379,South,False
+dcf00ad9-98e6-44c8-b5f3-9693133814c5,Love 2 Fire,2024-05-13,San Diego,18.0,32.7754088,-116.8004,South,True
+0e7ec8f8-87e5-4a70-9369-08b96059d3eb,Janell Fire,2024-05-14,Riverside,13.6,33.471139,-116.8539685,South,True
+94509745-c6c6-412e-8767-2b511381fe84,John Fire,2024-05-14,Merced,12.0,37.244144,-120.652034,Central,True
+190200af-43ff-4874-8cd0-ea681b1582ae,Cow Fire,2024-05-15,Kern,132.0,35.4759526,-118.7503007,South,False
+9c4b2458-d757-41c0-86cb-9cec1e9b4f83,Ranch Fire,2024-05-15,Butte,10.0,39.693268,-121.449913,North,True
+75070ec5-7169-459d-a57e-cb39f1768062,Idria Fire,2024-05-15,San Benito,29.0,36.490486,-120.801731,Central,True
+37e3db45-6b25-4f7b-a92b-84f10d197437,Petrol Fire,2024-05-17,Fresno,186.0,36.2748148,-120.33456,Central,True
+842042fa-04d9-49b2-af6e-92143b21ebb1,Roberts Fire,2024-05-17,Monterey,,35.829559,-120.811491,Central,False
+49095c12-ea76-4ac6-8034-ff1da7b6c03f,Mission Fire,2024-05-18,Riverside,27.0,33.984278,-116.583317,South,True
+b7ca9cee-f5e3-4d5c-afd0-19ade7b24ba9,Wind Fire,2024-05-20,Kern,121.0,34.96545,-118.99692,South,True
+d52efcc5-01bb-4f2e-b838-7599a1f17c14,Hall Fire,2024-05-20,Tehama,12.0,40.014819,-122.129559,North,True
+2578f6da-a787-4269-818d-c1616b35de18,Elk Fire,2024-05-21,Glenn,19.0,39.598771,-122.476758,North,True
+9967523f-061a-477c-9142-9660e9920a6b,Valley Fire,2024-05-21,Modoc,536.0,41.2449,-120.31,North,False
+9fdbe919-5581-44a9-aaf6-307037193995,Knolls Fire,2024-05-22,San Diego,17.0,33.02113,-117.170895,South,True
+198dd536-7be9-44ca-b300-763e8927737c,Seven Fire,2024-05-23,Butte,11.0,39.539678,-121.908346,North,True
+72e46bd8-232b-45c0-a715-46fec070b9e1,Panoche Fire,2024-05-25,San Benito,191.0,36.5097274,-120.8471351,Central,True
+f4fa469d-e2bd-41e7-bc84-86372acdcd44,Harford Fire,2024-05-25,Riverside,18.0,33.812223,-117.340976,South,False
+dd8e4500-bd34-4dea-acde-fd1b4ff00ca3,Shirleon Fire,2024-05-25,Riverside,34.0,33.895775,-116.901498,South,False
+159367fb-6bee-4914-8815-84f629994473,Holiday Fire,2024-05-25,Kern,397.5,34.8492868,-118.2554355,South,False
+3dce248e-b14c-4816-aab1-3ceefc59b26a,Nees Fire,2024-05-25,Fresno,47.0,36.850279,-120.771299,Central,False
+e9e95a19-489b-4a24-b0d8-2744f72dc605,Central Fire,2024-05-25,Fresno,12.6,36.67799,-119.7858,Central,True
+3f03a89c-3bdd-4ef8-a89f-c68161ee84e4,Border 51 Fire,2024-05-26,San Diego,12.0,32.57583,-116.76972,South,True
+4ee5e062-f374-4790-819f-21a9c6aca2d9,Flood Fire,2024-05-26,San Joaquin,57.7,38.017376,-120.944834,Central,False
+661cf1f8-a032-4812-96cc-ce45f8a0db31,Millerton Fire,2024-05-26,Madera,47.0,37.01741,-119.689804,Central,True
+85074131-29f7-435f-8f43-8c9cf067bbd2,Vince Fire,2024-05-27,Los Angeles,22.4,34.50941,-118.05215,South,False
+caaf80b4-1467-48b5-8517-5b55e75f5389,Five Fire,2024-05-28,Fresno,150.0,36.43706,-120.393699,Central,False
+a8dbeeba-fe5a-4cc2-b1f5-c0f62d9c13a7,Hill Fire,2024-05-28,Santa Barbara,1383.0,34.8936966,-119.5572279,South,False
+a4f1290c-c300-4ddf-a9c0-dcee4938e4eb,Pepper Fire,2024-05-28,Fresno,29.0,36.68768,-119.158199,Central,True
+367bb551-c370-4dac-9ce5-7ee4999878a5,Dillon Fire,2024-05-28,Riverside,34.0,33.925778,-116.600203,South,False
+f1d428ec-c2be-4b9a-bd76-86bfd6193cdc,Clark Fire,2024-05-28,Fresno,35.0,36.501499,-120.389098,Central,False
+dd4afe59-3fa5-4505-b519-ae21aaf822a0,Mocal Fire,2024-05-28,Kern,116.0,35.180776,-119.558308,South,True
+82b3117e-68c8-4994-99e2-c863fe19f38e,Shirleon Fire,2024-05-28,Riverside,15.0,33.896179,-116.917099,South,False
+9090538e-dcd6-451a-9641-fd08a8606707,Watt Fire,2024-05-28,Placer,19.5,38.728881,-121.392475,North,False
+a2d5f248-e4a3-4b3a-8327-83f2ba9b5be4,Mateo Fire,2024-05-29,Fresno,762.0,36.734329,-120.314598,Central,True
+83e1720b-4a7e-4402-891c-13a834b15d6e,Zediker Fire,2024-05-28,Fresno,35.0,36.617148,-119.520906,Central,False
+8b16b848-b0c4-4a65-87d7-7222b774a7fe,County Fire,2024-05-29,Tuolumne,13.0,37.828925,-120.634375,Central,True
+7f2a842e-30da-4f04-9c47-7abf1847355c,Devil Fire,2024-05-29,Kings,188.0,35.85008,-119.915199,Central,True
+b5746d62-f66c-4bc2-a8a9-4b91bce936b2,Bank Fire,2024-05-30,Tehama,12.0,40.089713,-122.398582,North,True
+24ea1259-3db7-44bb-9d52-ec12666d7c14,Howard Fire,2024-05-30,Riverside,32.0,33.56557,-116.718429,South,True
+e7d90ab8-6031-4178-826e-69bbba7e8866,Great 3 Fire,2024-05-30,San Diego,187.0,32.99611,-116.44756,South,False
+20df953f-6209-4537-943d-be4061a6cdef,Canal Fire,2024-05-30,Madera,827.0,37.081421,-119.962104,Central,False
+28552125-1000-40d7-b0bd-f1433fe82de4,Hawk Fire,2024-05-30,Fresno,10.0,36.842961,-119.601701,Central,True
+0262b8b8-a4cd-4dcf-a1e4-ad13c7569a0a,Firebaugh Fire,2024-05-30,Madera,1300.0,36.87565,-120.25511,Central,True
+74f2dc61-32ff-4e11-86e5-d19112203bc0,Valley Center Fire,2024-05-28,San Bernardino,10.0,34.879647,-116.792378,South,False
+2cedf02a-5a4b-4a3f-b8e6-bb5f9157c546,Yer1 Fire,2024-05-28,San Bernardino,10.0,34.88011,-116.815632,South,False
+6db79b13-4fbf-4f00-ae3c-f7da5e388a7a,Nby1 Fire,2024-05-28,San Bernardino,10.0,34.812972,-116.663042,South,False
+de3e7a5d-9f8d-4c72-b60a-d40b94ac83c2,Rosamond Fire,2024-05-30,Los Angeles,124.5,34.72107,-118.25483,South,False
+82165e58-8aeb-41a6-9416-8e08ccc11efe,Tesoro Fire,2024-05-31,Madera,109.0,37.01047,-119.7939,Central,False
+8f5c5e63-78a9-42d1-a3d9-57ddb6c6a0af,Limonite Fire,2024-05-31,Riverside,18.0,33.975351,-117.505873,South,False
+29be5ab1-03bc-46ca-b01b-5de2f4916c29,Red Fire,2024-05-31,Kern,98.0,35.601284,-118.4733,Central,False
+46d80e55-328e-4dd7-9563-41c794e34337,Field Fire,2024-05-31,Santa Barbara,201.0,34.9592,-119.698014,South,False
+aeaaa127-7246-4a93-b7af-1a705002ada2,Fields Fire,2024-05-31,Merced,22.0,37.565014,-120.425878,Central,True
+aa660305-cefc-41ce-8d06-f77dec63a8e3,Ranch Fire,2024-05-31,Kern,616.0,35.442336,-118.82214,South,True
+78c444a4-62f6-4a10-a6c5-82060428386c,Boyd Fire,2024-06-01,Tulare,36.0,36.573169,-119.238103,Central,True
+6a5bdbfa-a78f-45dc-a3b2-e417abfd9f50,Corral Fire,2024-06-01,San Joaquin,14168.0,37.633908,-121.50259,Central,False
+6d453d50-3d81-4ec5-a2b5-9b207a809fe3,Border 53 Fire,2024-06-01,San Diego,250.0,32.577083,-116.806666,South,True
+8272c94a-4757-4ee4-9395-69cf62f0d857,Raymond Fire,2024-06-01,Madera,27.2,36.974519,-120.044449,Central,False
+a952074a-0d98-4b47-a18e-f3265d778236,Park Fire,2024-06-02,Riverside,13.0,33.790804,-116.927045,South,True
+c1f2703e-94b1-4008-8f24-848ce731cf73,West Fire,2024-05-30,Kern,1575.0,34.91,-118.254,South,True
+ef29e2fa-0e3b-4d2b-8a4d-710b4ba0c4b9,Shadow Fire,2024-06-03,Kern,86.0,35.619008,-118.401334,Central,True
+6fd967b4-ccbd-46c2-a039-e9d5ab8bf0b2,Patterson Fire,2024-06-03,Alameda,95.0,37.714616,-121.568029,Central,False
+f9fafd72-6c1a-4a06-864f-dcd4ff15b5b7,Sorrel Fire,2024-06-03,San Bernardino,40.0,34.68341,-117.118935,South,False
+d88897da-5b31-475a-981f-6d8367809aef,Springs Fire,2024-06-04,Tuolumne,17.0,37.842308,-120.524741,Central,True
+b56fbb47-fef4-4027-b4dc-fb908dd86088,Russell Fire,2024-06-04,Fresno,25.0,36.916374,-120.657895,Central,False
+9c71fa25-b34c-44b2-82a9-ba8748df5822,Road Fire,2024-06-04,Kern,1088.0,35.113531,-119.48669,South,True
+8dc8f472-8478-4acd-abcd-53cff119034a,Lotus Fire,2024-06-05,Riverside,30.0,34.013717,-117.403656,South,True
+3f7e4057-f059-4878-9da0-7ee294cd77ce,Bitterwater ,2024-06-05,San Luis Obispo,331.2,35.37367,-120.094361,South,True
+ea843ab2-4115-4cab-9ef7-3a2cb3af9a15,Crystal Fire,2024-06-05,Napa,60.0,38.55954,-122.494472,North,True
+fd38093a-e9db-4603-99f0-e760d7c92e97,Little Fire,2024-06-06,Fresno,34.0,36.777907,-120.729222,Central,True
+db080174-df55-40f9-b969-6f7c5109ece9,Devil Fire,2024-06-06,Kings,210.5,35.85594,-119.94084,Central,True
+687f0b9f-3685-46d1-953b-38540b363b8c,Relay Fire,2024-06-06,Riverside,47.0,33.910994,-116.980503,South,True
+5fbf1bfd-1767-4459-a8f7-eee8e83463e8,Gaskell Fire,2024-06-06,Kern,403.0,34.82333,-118.30848,South,False
+e7293335-36b8-4f37-b809-7fc5e0d7b7da,155 Fire,2024-06-06,Kern,55.0,35.692183,-118.46771,Central,True
+2154a6a5-efaf-4c1f-a022-f9c9566a1a37,Lost Fire,2024-06-06,Kern,3600.0,35.735279,-119.69294,Central,False
+198d519a-12b0-455d-bae4-42f078683a31,Pan Fire,2024-06-07,Fresno,34.0,36.786999,-120.764998,Central,True
+9ed61dc6-ca25-4cba-a9b5-f39c07a617b8,Albers Fire,2024-06-07,Santa Clara,22.8,37.904572,-121.765839,Central,True
+8f3b0140-1a30-4433-a147-e8574581db2c,Garlock Fire,2024-06-07,Fresno,54.0,36.991558,-119.514348,Central,True
+fa87ab64-243c-4b62-90b7-312c020e656c,Morgan Fire,2024-06-07,Riverside,14.4,33.487833,-117.052745,South,True
+591daf80-c234-485c-8d0e-38c9c6049980,Poleline Fire,2024-06-07,Merced,30.0,36.928296,-120.834941,Central,True
+6b829633-220c-4833-b6a7-f3bd61c5d97d,Koala Fire,2024-06-07,San Bernardino,25.0,34.520882,-117.451094,South,False
+f0c2d5f8-c9d2-41c6-81b0-9bef9d78b798,Springs Fire,2024-06-07,Siskiyou,11.0,41.474683,-122.520453,North,True
+66cf145e-229a-4100-b7be-7d6514e3d897,Greenville Fire,2024-06-08,Alameda,44.0,37.72154,-121.702293,Central,True
+4cd301ff-b6a5-4615-b67d-d458beeefd6e,Cody Fire,2024-06-08,Kern,903.0,35.64995,-119.031458,Central,False
+075f245f-4c62-4ff6-b1da-5ed9273da348,Aquaduct 2 Fire,2024-06-08,San Diego,110.0,32.84445,-117.08492,South,False
+bcf1cd5e-d4c8-49bb-9635-230e0b1057b5,Rock Fire,2024-06-08,San Luis Obispo,50.0,35.774138,-120.772339,Central,True
+ed47f029-1282-4d6b-b00a-1abdc40418e5,Creek Fire,2024-06-09,Kern,50.0,35.346667,-118.386667,South,False
+32d9aad1-a755-4e28-8697-c593e45472b8,John Fire,2024-06-09,Contra Costa,55.0,38.00994,-121.91945,Central,False
+0059b627-3b2c-4f13-865d-246af0e62ee9,Forest Fire,2024-06-09,Los Angeles,41.1,34.51346,-117.785551,South,False
+ce63986b-174f-46e1-9e29-38e7c848783f,Rawson Fire,2024-06-10,Tehama,24.9,40.111484,-122.232365,North,True
+add17318-bcac-4a2a-b413-1e225d62812e,Spenceville Fire,2024-06-10,Yuba,23.0,39.133016,-121.309465,North,True
+24c4eb8f-5ee7-4fa9-ad87-b3c69d6580cd,Acorn Fire,2024-06-10,Calaveras,15.0,38.1179241,-120.79181,Central,True
+410327d5-b412-4a81-99f5-bd10c9e9c832,Cod Fire,2024-06-10,Siskiyou,28.0,41.900664,-122.444022,North,True
+d4696bb6-7e95-48ee-8573-477aa199a1c2,Flynn Fire,2024-06-11,Alameda,23.0,37.719182,-121.660326,Central,True
+06a7fc2d-2bf7-4595-8449-04bb3bcc3d5e,Jellys Fire,2024-06-11,Tehama,17.0,40.354308,-122.172379,North,True
+ff39bc4c-ad87-412a-b9bd-542cf13e9fb5,Stoddard 3 Fire,2024-06-11,San Bernardino,472.0,34.72209,-117.16739,South,False
+2ee0c53b-1f9a-461e-918d-b8a6dedc1bf3,Carmen Fire,2024-06-11,Riverside,64.3,33.91768,-116.75466,South,True
+bb8c7694-46c8-4eb0-8fa0-0c9d4b45664f,Travel Fire,2024-06-11,Fresno,10.0,36.074598,-120.102025,Central,True
+7860b848-c83b-4f45-9359-91836fc1d8c8,Lincoln Fire,2024-06-11,Los Angeles,17.0,34.65729,-118.09927,South,False
+408d5919-b681-4480-8fcb-634bd50494fe,Hinkley Fire,2024-06-11,San Bernardino,126.0,34.89273,-117.188996,South,False
+c0a1383e-6793-4916-a4a9-9c338ca92638,Oil Fire,2024-06-11,Kern,214.0,35.506667,-119.071667,Central,False
+4009f1e2-b3ff-407e-9aa1-a211930e6bff,Bear Fire,2024-06-12,San Luis Obispo,1410.0,35.293114,-119.953932,South,True
+deb14d04-54d8-498d-8f44-7e318d1a194f,Grant Fire,2024-06-12,Sacramento,119.0,38.59179,-121.17954,North,True
+1e0cde32-bc40-4d78-a9cd-052f304f1103,Llano Fire,2024-06-12,Los Angeles,30.0,34.498542,-117.686469,South,True
+578b4cc5-a0b3-4d99-b06e-69ffc53a6220,Johnson Fire,2024-06-13,San Joaquin,19.5,38.177683,-121.033739,Central,False
+cf71f1c1-3a96-4bc9-bb51-fe036b5c17c5,Peterson Fire,2024-06-13,Lassen,21.9,39.879737,-120.028888,North,False
+e493c4b8-5848-4f01-ac3a-d577c393eb12,5 Fire,2024-06-14,Kern,30.0,35.50256,-119.53449,Central,False
+03232795-7d5f-4998-b04b-98628cdb40db,Felipe Fire,2024-06-15,Santa Clara,19.1,37.28197,-121.73844,Central,True
+c93f7495-a345-4416-80b1-fb91996fa7dd,Post Fire,2024-06-15,"Los Angeles, Ventura",15563.1,34.79208,-118.8521,South,True
+2e93fb95-8e13-4724-b358-ca3824e4a6ca,Junes Fire,2024-06-15,Butte,1056.0,39.369439,-121.518592,North,True
+99234b51-ab68-4aac-978c-af52b5a2f575,Hernandez Fire,2024-06-15,San Benito,642.0,36.400976,-120.986676,Central,True
+e25bfa39-b7c2-418a-9dd1-af0fa6677fab,Rocky Fire,2024-06-15,Butte,17.7,39.548761,-121.355159,North,True
+b82bba9f-0d5e-44a4-9547-190c7b147ebc,Sioux Fire,2024-06-15,Madera,15.0,37.207647,-119.673538,Central,True
+520a9130-6e98-4f88-b654-0e77e33edb04,West Fire,2024-06-15,Los Angeles,300.0,34.73279,-118.29017,South,False
+d110b1b2-327e-43e9-9c26-d49a1fbcbf15,Hesperia Fire,2024-06-15,San Bernardino,1078.0,34.30769,-117.28811,South,False
+2aad2b91-45f7-42b9-8299-1cdf3aacf1c2,Excelsior Fire,2024-06-16,Sacramento,876.5,38.52658,-121.28408,North,False
+38faf6b6-365c-45f8-9e45-a6d121a4178b,Lisa Fire,2024-06-16,Riverside,890.0,33.943389,-117.06443,South,True
+8cc1df77-db00-4f1e-a167-66941973a5b9,Point Fire,2024-06-16,Sonoma,1207.0,38.705475,-123.012253,North,True
+b1c20387-c024-40d6-bb7d-ed46655c4222,Inkopah 5 Fire,2024-06-16,Imperial,30.0,32.655183,-116.099983,South,False
+e4775796-95cc-45ef-b47a-f07c84169590,Summit Fire,2024-06-16,San Bernardino,12.5,34.369667,-117.335667,South,True
+df73d9d0-1193-462a-836b-baca046bd399,Elgin Fire,2024-06-16,Merced,86.0,37.097775,-120.635371,Central,True
+b20598f6-8122-4d4f-bb49-1d9657b48916,Max Fire,2024-06-16,Los Angeles,337.6,34.67529,-118.27108,South,False
+cba02f77-7fd1-4870-b4b4-e25a1d30cfe8,Hidden Fire,2024-06-16,Shasta,45.0,40.72052,-122.23967,North,True
+b1345511-654e-48c2-a117-7c5c3322567e,62 Fire,2024-06-16,Riverside,12.8,33.984079,-116.583039,South,False
+2a44c40f-2777-488e-8830-bdb0c668b0b8,Tuscany Fire,2024-06-17,Riverside,126.0,33.847642,-116.569117,South,False
+4cc240db-5c8a-4833-a4c6-8757772a858f,Slough Fire,2024-06-17,Riverside,33.0,36.996139,-120.383187,Central,True
+a172c94e-6352-456e-b2fd-424844667ec2,Railroad Fire,2024-06-17,Madera,13.0,37.010829,-120.056215,Central,True
+311ac02a-61aa-4a29-980a-998ce071f438,Sites Fire,2024-06-17,Colusa,19195.0,39.31646,-122.46934,North,True
+9f426988-5213-4e2c-931f-52517cb4d3e1,Stage Fire,2024-06-17,Tulare,81.2,35.942249,-118.946399,Central,False
+84856109-00eb-410f-b86e-908b8788fbfb,Coast Fire,2024-06-17,Monterey,15.0,36.311477,-121.855352,Central,False
+4c10216b-5a51-4a3d-ae55-700d44bd2bee,Douglas Fire,2024-06-17,Sacramento,585.0,38.54166,-121.24438,North,True
+ea7c5069-2636-470b-bfba-5aa621fb8a98,Aero Fire,2024-06-17,Calaveras,5284.8,38.031684,-120.684174,Central,True
+a53fc171-b27f-4475-8968-4789becbf807,Ingomar Fire,2024-06-17,Merced,12.0,37.15858,-120.968478,Central,True
+120b981a-e8e9-45a9-aeee-f1f0d1aa2aaf,Spring Fire,2024-06-18,Tuolumne,51.3,37.843349,-120.50804,Central,True
+cd7aebca-2b90-4953-a108-2a0cab35a196,Sky Fire,2024-06-19,Kern,528.0,35.32752,-119.462711,South,False
+2d437393-53dd-43c7-93db-5822d65372b8,Scotts Fire,2024-06-19,Lake,38.0,39.118221,-122.984408,North,True
+cd369e40-e1c3-48be-8ef4-4561980bd9b1,Daytona Fire,2024-06-19,Kern,123.0,35.382,-118.878444,South,False
+5892dc0c-3c9e-481e-8be1-580a1f9c8bdc,Vista Fire,2024-06-19,Merced,25.0,36.960029,-120.653749,Central,True
+965204c6-995d-41ef-9df8-6e1ffa3f1538,Side Fire,2024-06-19,Tulare,137.0,36.016118,-118.828001,Central,False
+ccba94f4-0300-45e6-9f9c-247ad68ef603,Kirk Fire,2024-06-20,Solano,20.0,38.220139,-122.234173,Central,True
+d379549a-4026-49d4-81f7-12eee7c3134c,Double Fire,2024-06-20,Yuba,12.5,39.458459,-121.303342,North,True
+f7853da2-4ea7-4d3d-8dcd-a032f1e68275,Pfe Fire,2024-06-20,Placer,15.0,38.728881,-121.392475,North,False
+61fcca17-72ce-4d55-ab63-b476f513d46b,Basalt Fire,2024-06-21,Merced,58.0,37.060845,-121.057483,Central,True
+c393bae6-7c2f-49e0-8d83-e1bb77d887d7,Gulch Fire,2024-06-21,Madera,11.0,37.313117,-119.791537,Central,True
+bc72883a-cba7-40df-9188-54c801003b3b,Water Fire,2024-06-21,Kern,546.0,35.60366,-119.96709,Central,True
+dc7cec75-1f29-498e-9139-01644df3b418,Jolon Fire,2024-06-21,Monterey,10.2,35.87405,-120.835545,Central,False
+3c562f83-c547-4567-a729-9cf73cdf83c4,Willow Fire,2024-06-22,Madera,213.0,37.154953,-119.91267,Central,True
+0aa93bff-3d1e-43af-9958-fa526cd40c31,Border 58 Fire,2024-06-22,San Diego,137.0,32.58748,-116.894511,South,True
+912ab9e0-9c07-47c9-8c02-c140d91722ee,Watts Fire,2024-06-22,Fresno,90.0,36.91237,-119.419517,Central,True
+ad646835-4be4-466a-967e-7c6382f04bf6,Needles Fire,2024-06-22,San Bernardino,70.0,34.85092,-114.61131,South,False
+ba97837b-0723-465c-8782-4b5168dcbe94,Valley Fire,2024-06-22,Tulare,2.0,36.274399,-119.090599,Central,False
+7dcfb7b4-7b93-4338-8969-ba1041ab9986,Oak Fire,2024-06-23,Riverside,13.3,33.653953,-116.927015,South,True
+112e618e-f612-405b-8908-5df603790f77,10th Fire,2024-06-24,Kern,133.0,34.974609,-118.137537,South,False
+1d36aec9-c1bd-4049-a40b-096c6b7dc0b7,Serrano Fire,2024-06-24,Riverside,11.5,33.89433,-117.55522,South,True
+ef627541-e8c5-410d-80b4-d6216e4bbbcb,Muscat Fire,2024-06-24,Fresno,142.0,36.68179,-119.35579,Central,True
+972ad75a-fadc-4018-945d-6f5e8b10db6b,White Fire,2024-06-24,Mariposa,52.0,37.42087,-120.00789,Central,True
+f2432688-2a7d-4030-b3be-94991c782cf5,Willms Fire,2024-06-24,Tuolumne,12.0,37.814796,-120.656478,Central,False
+ce429295-7bae-4567-b520-77c78773ece3,Amoruso Fire,2024-06-24,Placer,438.0,38.82437,-121.3909,North,True
+bda3e0c7-b52b-43ca-9459-54fc1a490bc5,1-2 Fire,2024-06-24,San Joaquin,215.0,38.029246,-120.956888,Central,True
+31a75af9-c850-423f-9a3e-2d8be2bb5f07,Apache Fire,2024-06-24,Butte,691.0,39.418598,-121.482631,North,True
+dbcdf92c-2be1-4f61-afa7-e0eae6cec5c3,Bear Fire,2024-06-24,Mariposa,19.0,37.557104,-120.171776,Central,True
+f4e5e8d4-2398-42c4-ac64-42750dca4e7f,Lavender Fire,2024-06-25,Kern,110.0,35.61181,-119.956633,Central,False
+26f3518d-8978-4220-b98b-42d51c89ef02,Preston Fire,2024-06-25,Sonoma,11.0,38.845861,-123.019703,North,True
+220ed40b-e932-487d-a206-fa99fb194849,Fresno June Lightning Complex,2024-06-24,Fresno,10616.0,36.78113,-119.345863,Central,True
+5da0884b-54c9-453c-9e71-54faa8ec0993,Anchor Fire,2024-06-25,Fresno,12.0,36.631882,-119.3226,Central,True
+15fecb82-73d1-4cde-b30b-ce5e14cb8cab,Round Fire,2024-06-25,Kern,300.0,35.48989,-118.93111,South,False
+3ad0f5ed-bb4e-4289-bce3-72a1a843ecb9,Crabtree Fire,2024-06-25,Stanislaus,53.9,37.732422,-120.596351,Central,True
+99c744c7-b28d-48d4-a5ce-55fc82f942d4,Pass Fire,2024-06-26,Alameda,20.0,37.744764,-121.596245,Central,True
+9226f0ee-ae1d-4ca7-8a21-9390b6215c85,Basin Fire,2024-06-26,Fresno,14023.0,36.868064,-119.110336,Central,False
+9013c77d-b3dc-48c2-8169-5be382acd2e5,Columbia Fire,2024-06-26,Los Angeles,355.5,34.72313,-118.325308,South,False
+fd62ec6c-4c45-4f1e-a6ca-243c424490cd,Clear Fire,2024-06-26,Modoc,890.0,41.884414,-121.239191,North,False
+57c216a3-72ab-4647-970a-163b1267b33a,Empire,2024-06-26,Contra Costa,250.0,37.933129,-121.777999,Central,True
+367eee05-f2fb-41ba-ac19-4a4f2a7784e2,Hollow Fire,2024-06-27,San Joaquin,210.0,37.672148,-121.457333,Central,True
+aeec4240-3b0f-44b8-b8be-21da8e9b5acb,Veterans Fire,2024-06-27,Shasta,85.0,40.477613,-122.544406,North,True
+68755884-e4c5-4564-830e-94df1e45f9bf,Bar Fire ,2024-06-27,Butte,36.0,39.5281902,-121.533535,North,True
+18a08d2e-68bf-46af-84eb-40cdb3e20e87,Spring Fire,2024-06-28,Tehama,99.5,40.402809,-121.994709,North,False
+b12d1a65-9cf4-4706-af93-bed155dedb27,Lime Fire,2024-06-28,Calaveras,27.0,38.197384,-120.80076,Central,True
+4d1eb95c-6e27-4af4-9133-d053b8310cbd,Sheering Fire,2024-06-24,Tuolumne,528.0,38.163167,-119.985167,Central,False
+c65eb4f5-33c6-4472-90e9-d286270fad66,Adobe Fire,2024-06-28,Stanislaus,41.0,37.422757,-121.36663,Central,True
+0df347a3-2aa0-463d-bb06-2ecc2f5275c6,Cotton Fire,2024-06-28,San Luis Obispo,202.0,35.782724,-120.202099,Central,True
+b626b2e7-7816-4152-9515-c8db804022ff,Frazier Fire,2024-06-28,Fresno,10.8,37.06783,-119.50857,Central,True
+d6fdb527-4cdb-47c0-8c60-58bb42dd31e1,Lonoak Fire,2024-06-28,Monterey,255.0,36.21923,-121.08223,Central,True
+e9b91c35-173f-4e81-a03a-cd63fac47e5e,Round Fire,2024-06-29,Riverside,344.0,33.94343,-117.061943,South,True
+537d9c10-45f0-4cef-b936-580e9f08775c,Mines Fire,2024-06-29,Alameda,5.0,37.520283,-121.5458,Central,True
+86c8ff02-a1bd-4de9-80d6-a6cfefa224eb,Creek Fire,2024-06-29,El Dorado,16.0,38.895723,-120.930485,North,True
+f64533e4-f034-4660-a6fa-31a36d5616e0,El Paso Fire,2024-06-29,Kern,471.0,35.486517,-117.74823,South,False
+1a69fba3-9511-4978-b8ec-3392d6a64973,Indigo Fire,2024-06-30,Los Angeles,21.6,34.45733,-118.64093,South,False
+ca49af04-92e9-4e98-809a-8607939a4c2d,Sierra Fire ,2024-06-30,San Bernardino,400.0,34.04119,-117.43441,South,True
+3b60ebfe-2fd6-4f0d-9a88-22d1e0c0941a,Brentwood Fire,2024-06-30,San Luis Obispo,29.8,35.279739,-119.95363,South,False
+ca854fbb-92a1-4142-8155-4efd9c0f3906,Canyon Fire,2024-06-30,Stanislaus,80.0,37.438803,-121.335653,Central,True
+60babd50-9806-43f4-abed-d2718bd70f7f,Kitchen Fire,2024-07-01,San Diego,43.1,32.717444,-116.47191,South,True
+99f2e9d4-f771-40d4-8eb2-d56ab49ef211,Kern Fire,2024-07-01,Kern,15.0,35.434012,-117.977028,South,False
+b0bd7da9-58b2-405b-ab35-bfd931bf4a78,Mccain Fire,2024-07-01,San Diego,1595.0,32.660837,-116.231794,South,True
+4a98e8c8-7580-4a5f-b15d-4f7190db358e,Sunrise Fire,2024-07-01,Los Angeles,35.3,34.432003,-117.834801,South,False
+5bc3c8c8-d881-4455-8a7d-93811e70b0d9,High Desert Fire,2024-07-01,Lassen,10.0,40.408993,-120.52602,North,True
+a0512940-e935-452a-b4a1-bf8e6fbee93a,Toll Fire,2024-07-02,Napa,41.0,38.63744,-122.585297,North,True
+dd88859f-53c8-41f4-b697-5e7623f8eeae,Thompson Fire,2024-07-02,Butte,3789.0,39.53793,-121.5467,North,True
+2bce08e5-efea-409f-a8c6-bc8f9254432e,Yolla Fire,2024-07-02,Shasta,19.3,40.386141,-122.760479,North,True
+40dd06ef-4937-4646-8950-849397eba75f,Denverton Fire,2024-07-02,Solano,25.0,38.242509,-121.91466,Central,True
+4190d31c-2571-40cc-9f84-bbc320ff9b62,Border 60 Fire,2024-07-02,San Diego,22.5,32.582559,-116.616755,South,True
+ef4e05b7-9ca7-42a0-afbc-2c98accaf08c,Airline Fire,2024-07-02,San Benito,1295.0,36.65921,-121.22114,Central,True
+b5803b5d-30ac-4638-8be4-b29eb4386d6d,Moccasin Fire,2024-07-02,El Dorado,51.0,38.63826,-120.774929,North,True
+f56284c7-82cf-4384-a344-61e133842dcc,Bowman Fire,2024-07-02,Kern,13.0,35.608374,-117.899544,Central,False
+073a621b-0e81-4a52-9332-1b32a9400d21,Luken Fire,2024-07-02,Riverside,18.0,33.79682,-117.264072,South,True
+475bb3e7-2ff7-45dc-8a88-ad819f7c6d7e,Power Fire,2024-07-02,Kern,200.0,35.470889,-118.750959,South,False
+6aa086da-4175-4eec-88a4-563e410f55a0,Sharp Fire,2024-07-03,Ventura,133.0,34.294625,-118.742209,South,False
+5a0d9121-cb79-420a-bc1b-e0a897674944,Olive Fire,2024-07-03,Kern,1310.0,35.612809,-119.9569496,Central,False
+2e65fe33-1053-4be1-8025-ea4116b7b60b,Berry Fire,2024-07-03,Kern,59.8,35.633333,-118.816667,Central,False
+798bb0b3-8d70-4d9c-a0b6-094c9013a4da,Shelly Fire,2024-07-03,Siskiyou,15520.0,41.465297,-123.057551,North,True
+3400d0b8-e3e2-40a1-928b-47e56e243937,Orchard Fire,2024-07-03,Kern,830.0,35.10995,-118.3970832,South,False
+697597c5-38dd-4db4-8f1a-e9d53c56b2e5,Adams Fire,2024-07-03,Lake,16.0,38.91033,-122.607362,North,True
+4d60a968-e916-483c-89b8-ae7991b191a2,Watt Fire,2024-07-03,Placer,22.9,38.736113,-121.392532,North,False
+da951cd4-b460-4d36-a4c7-f914f12ac31f,Olinda Fire,2024-07-03,Shasta,98.0,40.439362,-122.415486,North,True
+4130ec76-340c-450d-996e-c4e2c71a2365,Little Fire,2024-07-03,Fresno,11.0,36.786172,-120.757128,Central,True
+cfed11d4-8e8e-4d81-b373-f96c756ee12f,Grubbs Fire,2024-07-03,Butte,10.0,39.43511,-121.507399,North,True
+2a21f77a-0db4-4cd9-b1a6-3af4ead89e8d,Slough Fire,2024-07-03,Sacramento,11.0,38.493205,-121.161253,Central,True
+4a8ced50-3e3d-412e-87cf-37ee5045ddeb,Adrian Fire,2024-07-03,Los Angeles,80.0,34.573279,-118.1935,South,False
+263df749-7279-4200-9c93-b36eb00526c7,Grande Fire,2024-07-04,Stanislaus,323.0,37.46973,-121.23728,Central,True
+22d0590d-60a8-488c-9ca9-605e686473a5,Sotelo Fire,2024-07-04,Riverside,17.0,33.72325,-117.23049,South,True
+b60b3089-a801-462b-a3de-3ded5f8c72ea,Deer Fire,2024-07-04,Tehama,31.9,40.2003,-122.30328,North,True
+289f036a-eb92-4ae2-9d1a-0356a259dfda,Highway Fire ,2024-07-04,Kern,75.0,35.25322,-119.2071,South,False
+12b846f3-b12a-477c-acb0-14a93a94412e,Meiss Fire,2024-07-04,Sacramento,17.8,38.483838,-121.074404,Central,True
+a96e7558-807f-481e-a8c5-ddadc9829be7,French Fire,2024-07-04,Mariposa,908.0,37.50959,-119.9771,Central,True
+bb10e33a-6f40-44f4-875b-1f87694e87a7,Nason Fire,2024-07-04,Riverside,65.0,33.928252,-117.191529,South,True
+86cbe59b-509f-4d16-bd7b-ac29e1145084,Sonora Fire ,2024-07-04,San Bernardino,5.0,34.50711,-117.5124,South,False
+94cb3aa5-ae82-4b57-8b25-b59309da9f23,Lumpkin Fire,2024-07-04,Butte,7.5,39.54992,-121.35037,North,True
+3dddbc43-507f-4b3f-ace9-14342e2ea5af,Rd 18.75 / Ave 24 Fire,2024-07-04,Madera,10.0,37.09824,-120.206748,Central,True
+e829b726-f797-435e-85d5-fd2b4fa5b2cd,Storey Fire,2024-07-04,Madera,10.0,36.974414,-120.032252,Central,True
+c850a914-f9f2-4e3f-9605-45c3c871ac93,Paloma Fire,2024-07-05,Merced,14.4,37.396908,-120.460411,Central,True
+81fa266f-2ad8-4826-a316-faf872deae23,Dersch Fire,2024-07-05,Shasta,57.0,40.494374,-122.04948,North,True
+2a35910f-6546-4f86-9314-846774ae7776,Hills Fire,2024-07-05,Riverside,71.0,33.757944,-117.113903,South,True
+bd450df3-28c4-497b-aa53-6bb4cf72c9ca,York Fire,2024-07-05,Kings,60.0,35.82553,-120.05765,Central,True
+bc6db02b-254b-4857-9bd9-2ec52580960e,Lake Fire,2024-07-05,Santa Barbara,38664.0,34.785,-120.044833,South,False
+a34d2d90-9bc3-4d2c-bf8f-66b01d3792c3,Plenty Fire,2024-07-05,Los Angeles,77.0,34.4792756,-118.506107,South,False
+1fee6b10-8868-412b-973d-9af87fd96c06,Rancho Fire,2024-07-05,Ventura,13.6,34.173631,-118.853661,South,False
+2b097232-3f87-4cf3-85de-169a64cddc14,Vestal Fire,2024-07-05,Tehama,19.1,40.200879,-122.539089,North,True
+5c70cc79-8ef5-4306-97fa-74093ab5bd89,Pocket Fire,2024-07-06,Sonoma,11.0,38.742834,-122.907373,North,True
+e99e51fc-7eb4-40eb-82a0-22bc6989543f,Pay Fire,2024-07-06,El Dorado,77.0,38.7231,-120.7549,North,True
+b7ae358d-2766-4f99-a677-f231fae07dd8,Cahuilla Fire,2024-07-06,San Bernardino,75.0,34.5444065,-117.131163,South,False
+7701bdad-0622-432c-a822-1d6bf6de8c2d,Lucerne Fire,2024-07-06,San Bernardino,419.0,34.45196,-117.03341,South,False
+4377f847-6f0f-470b-8319-4cafd43eb902,Top Fire,2024-07-06,Riverside,48.5,33.964275,-117.3048,South,True
+47d84716-507a-4630-af90-8ecdf542bc9d,Granite Fire,2024-07-06,Mariposa,55.0,37.7133123,-120.325444,Central,True
+59096d89-7195-4b37-b4cc-6d02ab922848,View Fire,2024-07-06,Ventura,14.2,34.19518,-118.90918,South,False
+c709ed98-7c0b-4b1f-880b-ca435696b8fa,Blue Water Fire,2024-07-06,San Bernardino,150.0,34.169517,-114.276308,South,False
+3a6eccd0-40fa-4d68-97fa-e38f93f0458c,Vista Fire,2024-07-07,San Bernardino,2936.0,34.292101,-117.606101,South,False
+ac4229e1-c4aa-498e-b407-4c19021a5cee,Post Fire,2024-07-07,Riverside,11.0,33.788907,-117.293584,South,True
+f2edef16-123c-47df-8cfb-5822aaa4e6eb,North Fire,2024-07-07,Modoc,4685.0,41.256864,-120.503588,North,False
+fb03fcdb-e84c-4edd-8457-126b805119f2,Royal Fire,2024-07-07,Placer,215.0,39.2393,-120.4168,North,False
+f500704e-ed06-4a63-8ac4-55dc34c688d2,Hilldale Fire,2024-07-07,Merced,10.4,37.081199,-120.998125,Central,True
+14837591-2b5d-43c0-bfa9-48d9ed8da226,Tesla Fire,2024-07-08,Alameda,27.0,37.66504,-121.696665,Central,True
+f030fe29-09cc-4912-91ce-4c47048f6fb4,Sand Fire,2024-07-08,Tulare,31.0,36.640352,-119.242623,Central,True
+d08b8b6b-585b-40c2-9b40-99ec5adf5513,Mina Fire,2024-07-08,Mendocino,98.0,39.970543,-123.38746,North,True
+1d2f4147-5768-4f7a-b777-42f72c9d75b4,Bogus Fire,2024-07-08,Siskiyou,411.0,41.884429,-122.392257,North,True
+50cb3627-a575-44c7-b740-498a14c33a1f,Franklin Fire,2024-07-08,San Luis Obispo,53.0,35.591462,-120.645939,Central,True
+6436e8b1-ccaf-427b-87f1-25334be1ab1a,Caliente Fire,2024-07-08,Kern,60.0,35.273067,-118.651434,South,False
+704f4c46-c67f-4cd6-ad76-1bb893764f0e,Cow 2 Fire,2024-07-09,Tulare,509.0,36.026333,-118.801528,Central,True
+8887929d-bf06-47d5-aa8b-c592cbe60134,Teresa Fire,2024-07-09,Santa Clara,20.0,37.201128,-121.736403,Central,False
+16fd6b9b-95dd-4fac-a4bb-43af69c55401,Todd Fire,2024-07-09,Los Angeles,35.0,34.7192091,-118.023431,South,False
+24a84ad7-76f0-4880-94d6-15afe21ba92c,Panoche Fire,2024-07-09,San Benito,93.0,36.6067,-120.8765,Central,True
+45612673-c1eb-4b45-823c-58ac4cd9bf04,Woodland Fire,2024-07-10,Los Angeles,20.3,34.60698,-118.3211,South,False
+095a04be-5c4f-46bc-a26d-afee87fe3013,Poppy Fire,2024-07-10,Los Angeles,87.0,34.43725,-118.3404,South,False
+fdb9b539-dbfe-4112-98b3-ce893d831e9e,Point Fire,2024-07-10,Humboldt,85.0,40.11416,-123.7729,North,True
+c9814313-be52-4d48-a846-266c8b156c38,Breckenridge Fire,2024-07-09,Kern,277.0,34.400099,-118.783698,South,False
+7c1116af-a5e8-4a35-95b6-6f46dddb7f7b,Ranch Fire,2024-07-10,Lassen,20.8,39.803617,-120.03505,North,False
+e7249ade-ad19-4caa-a763-a2181e9658f8,Railbridge Fire,2024-07-11,Butte,130.0,39.40436,-121.49395,North,True
+56f348d1-578a-4495-afa9-045eb8d3181b,Carrizo 5 Fire,2024-07-11,San Diego,10.0,32.636552,-116.165773,South,False
+2987a61b-04b5-46f7-9d10-a44a98f2c906,Bluff Fire,2024-07-12,Riverside,50.0,33.95319,-116.87638,South,True
+1b0ccbca-742f-4831-a196-476252eaf7c1,Ranch Fire,2024-07-12,Monterey,29.2,35.9001968,-120.433304,Central,True
+adb3cd9f-c3bb-45c6-8ee7-7de9728408fb,Athens Fire,2024-07-12,Placer,260.3,38.8364594,-121.332377,North,True
+6ba3ef43-a6ad-486d-8df8-ec24dfdcbfff,Pauba Fire,2024-07-12,Riverside,101.0,33.485557,-117.02173,South,True
+60b87395-037e-4e90-be9d-00f555a2bf2b,Indiana Fire,2024-07-12,Merced,20.0,37.112938,-120.595644,Central,False
+b1e1dde9-05f4-46c8-b539-dccd6d54dbe5,Pilot Fire,2024-07-12,Kern,50.0,35.2928626,-119.242617,South,False
+5d90917c-38cf-4ea9-86d6-e3a1d2728b0a,Hurricane Fire,2024-07-13,"Kern, San Luis Obispo",12703.0,35.199333,-119.695667,South,False
+597e7925-6013-4b71-a67a-ddaeec31b92a,Soda Fire,2024-07-13,San Luis Obispo,161.0,35.009077,-119.531779,South,True
+277af290-74fa-4b77-9f74-58b232a4f098,White Fire,2024-07-13,Kern,5646.4,34.963024,-118.533425,South,True
+bddf75c9-e5b6-4b7c-af80-a9f1dd57963b,2024 SQF Lightning Complex,2024-07-13,"Kern, Tulare",33026.0,35.986772,-118.311422,Central,False
+5c4423ff-da1b-4b58-a72b-1fbeb4522da9,Minor Fire,2024-07-13,Los Angeles,50.0,34.67478,-118.253976,South,False
+6092d73f-828a-4218-b723-0449fb456861,Rancho Fire,2024-07-13,Kern,9950.0,35.10343,-118.746636,South,True
+61215509-76e2-409a-b3df-71cb588e3387,Packsaddle Fire,2024-07-13,Tulare,47.0,35.9273945,-118.429923,Central,False
+5f6960bc-d915-41c0-8cf0-0a3b7f0af755,Horse Fire (Previously 3-7),2024-07-13,Lassen,42.0,40.9067636,-121.179979,North,True
+0c244aa0-4712-4a7c-93d6-42607825a950,Rim Fire,2024-07-13,Lassen,1025.0,40.90368,-121.160755,North,True
+8ff00a3e-f9a6-4c09-8aa0-5549f351312f,Quality Fire,2024-07-13,Inyo,51.0,36.576457,-118.057587,Central,True
+085e88f6-33b7-4aef-adea-cda9dc7ef7f4,Mcnab Fire,2024-07-14,Mendocino,10.0,39.041985,-123.15297,North,True
+e336a3ee-7318-4439-bb9d-b23f325782e8,Solar Fire,2024-07-14,Monterey,11.0,35.856649,-120.278024,Central,True
+52f6d338-b396-418c-bff2-17c8ba9412fb,Laura Fire,2024-07-14,Kern,77.3,35.56702,-118.40739,Central,False
+8a0cf23b-e02c-476b-83e4-11bafd022142,Dewey Fire,2024-07-14,Siskiyou,109.0,41.765149,-122.353169,North,True
+cb115973-a1bd-4023-8445-3566116629e7,Pickett Fire,2024-07-14,Trinity,22.0,40.3464,-123.362,North,False
+60b0ba42-478d-4089-8a27-43b33accb9ed,Lost Hills Fire,2024-07-14,Kern,4032.0,35.636093,-119.669093,Central,False
+170e3b34-380c-4293-9b3e-d1bdd1763e6f,Holloway Fire,2024-07-14,Kern,10.0,35.6453,-119.76107,Central,False
+89fb8816-bcd5-48ef-8ecb-7d762731225e,Paradise Fire,2024-07-15,Siskiyou,101.0,41.787938,-122.516407,North,True
+d226687e-93d2-48ad-a17a-acbee0ac4efc,5 Fire,2024-07-15,Kern,348.0,35.784624,-119.779871,Central,False
+92340f74-78cc-4fe6-960b-eac31e21340c,Point Fire,2024-07-15,Modoc,298.0,41.7975,-121.369,North,False
+c9806a95-09ca-4b22-97ae-a9f822608e6d,San Joaquin Fire,2024-07-15,Lake,8.43,38.979194,-122.684661,North,False
+915d22c2-22e8-4720-a486-196e23f31150,Hill Fire,2024-07-16,"Humboldt, Trinity",7224.0,40.7721611,-123.63975,North,True
+f27ffd72-b167-4212-a4f9-a8f8099469e0,Willow Fire,2024-07-16,Kern,174.6,34.92221,-118.257558,South,False
+aeab6c71-3acc-4c35-b6e4-4c171a33af62,Donomore Fire,2024-07-16,Siskiyou,35.0,42.0083,-122.90457,North,False
+d3a9b57f-dc1c-4640-ab42-727b3960b241,Sentinel Fire,2024-07-14,Fresno,258.0,36.759833,-118.663333,Central,False
+2fedc823-b47c-4edb-8993-600bf99e2122,Sloane Fire,2024-07-17,San Diego,14.0,32.773489,-116.803223,South,True
+b952f0cd-8fc8-4877-bf93-a45d80474372,Ducor 2 Fire,2024-07-18,Tulare,142.0,35.96289,-119.0507,Central,False
+dcfb3ac9-baa3-486e-885f-d15bf6e27afc,Tire Fire,2024-07-18,Fresno,16.0,36.29538,-120.267799,Central,False
+888e269f-348c-47ce-8ed6-d95267d1dd9b,Dorado Fire,2024-07-18,Fresno,43.0,36.29802,-120.211458,Central,True
+f6ef4321-1db2-479e-a658-09174fb579cd,Panoche Fire,2024-07-19,San Benito,37.0,36.606754,-120.876583,Central,False
+fd9d5a58-d9d5-4904-90d0-0d85f3d6231e,Liberty Fire,2024-07-19,San Joaquin,104.1,38.2391935,-121.0869519,Central,True
+d24167a5-911d-433a-a1ba-cef5dca6aeb0,Deer Fire,2024-07-19,Los Angeles,272.0,34.5938959,-118.063529,South,False
+73ee0e93-b35e-43a0-9475-8a45aacbae1c,Abbey Fire,2024-07-19,San Bernardino,10.0,34.083439,-117.139626,South,False
+d3a2cf16-c3b9-499d-a6c7-4b8875998bb9,Fork Fire,2024-07-19,Los Angeles,301.0,34.239686,-117.76113,South,False
+edcab1ce-ee89-4005-b636-4ec33a32bd3f,La Tuna Fire,2024-07-19,Los Angeles,43.0,34.23514,-118.30239,South,False
+903c80ce-5474-4a5a-95f9-e5862b2856f1,Lehi Fire,2024-07-19,Placer,9.0,38.8807773,-121.156605,North,True
+e02d609f-2db6-42a9-b929-368c1ffe018c,Lookout Fire,2024-07-19,Madera,11.0,37.3137,-119.6859,Central,True
+01c86c23-8d70-4c4e-9775-1ca094dfbbc7,Ridge Fire,2024-07-20,"Colusa, Lake",2756.0,39.0329124,-122.457217,North,True
+dec6ffd5-3d2f-4357-9711-dab662722c58,Tin Fire,2024-07-20,Riverside,125.0,33.847742,-117.461546,South,False
+008caaaa-8cea-4fb6-97a7-4cb95d750f0d,Rios Fire,2024-07-20,Mendocino,6.4,39.635533,-123.344954,North,True
+59ae65d6-def2-4848-8cad-5ebec969cc16,Coyote Fire,2024-07-20,Calaveras,203.0,38.031044,-120.852597,Central,True
+ba712fe1-2523-473e-80ff-9bfbfdfa39dd,Peach Fire,2024-07-20,Monterey,80.0,36.1933173,-120.777302,Central,True
+56cc02b3-4dfb-4509-b3d2-c5bdb7481abd,Eagle Fire,2024-07-21,Riverside,1710.2,33.824352,-117.502905,South,True
+130dd62c-2276-4356-9524-562236bfaff8,Hawarden Fire,2024-07-21,Riverside,527.0,33.9278521,-117.3727011,South,False
+ff69211f-e39d-4974-8396-c50a46821bb5,Canyon Fire,2024-07-21,Stanislaus,15.0,37.47012,-121.24303,Central,True
+88190b2c-eb3e-4293-9a01-a18df2517dae,Wasioja Fire,2024-07-21,Santa Barbara,70.0,34.9842984,-119.782853,South,False
+04939a1e-e735-4c6f-8148-4ca8a58e263c,Columbia Fire,2024-07-22,Riverside,57.7,33.999524,-117.32122,South,True
+683af4f3-37ca-4c1d-81f3-5348ffbfee2c,Tar Fire,2024-07-22,Kings,32.0,35.960403,-120.154889,Central,True
+8ef9f3d7-125c-42a3-8654-f11eacb30b9d,Gold Complex,2024-07-22,Plumas,3007.0,39.726014,-120.535158,North,False
+e3b62ab2-1900-45e2-a3c9-bbe45d96379a,Pencil Fire,2024-07-22,Modoc,396.0,41.80078,-120.519727,North,False
+55bd9617-c8cc-4062-b75b-8ed05328605d,Juniper Fire,2024-07-22,Riverside,15.0,33.757839,-117.112942,South,True
+5002319c-73be-49c6-bd3e-ee8a2275b437,Maria Fire,2024-07-23,Calaveras,71.0,38.2856696,-120.656662,Central,True
+1fb7abf0-6d39-4453-8507-4ba02c7489b3,Border 63 Fire,2024-07-23,San Diego,12.0,32.59738,-116.568589,South,True
+07237a37-5e0e-44f9-9255-7442bd596f77,Circle Fire,2024-07-23,Madera,49.0,37.152487,-119.65963,Central,True
+4f825f9d-08d2-4ad6-87fd-d5152ad6b4ce,Metz Fire,2024-07-23,Monterey,1100.0,36.3404047,-121.199629,Central,True
+f7ed042a-a219-44ef-b856-a6ec000fc194,Oakdale Fire,2024-07-23,Merced,96.0,37.430142,-120.541611,Central,True
+852ed4e7-2505-41dc-9070-a71a0dce290a,Cow Camp Fire,2024-07-23,Mono,292.0,38.300167,-119.074167,Central,False
+46a2ab3e-8d76-4f30-8453-248c47b99624,Harry Fire,2024-07-23,Siskiyou,10.0,41.673939,-122.369802,North,True
+6c0ae648-b287-4a3f-9c12-2c5f26494e86,Beaver Fire,2024-07-23,San Benito,19.0,36.362544,-120.802733,Central,True
+d524998a-1423-4088-a562-b5b511b6457b,Acres Fire,2024-07-23,Madera,10.0,37.081853,-120.074549,Central,True
+e35176e8-fbe8-451a-ba16-3bdddb7b83e0,Grove 2 Fire,2024-07-24,San Diego,863.0,33.409448,-116.741601,South,True
+da3ce6fb-d828-4f22-bff2-ca124a86db5b,Bullion Fire,2024-07-24,Mariposa,50.0,37.51019,-120.046081,Central,True
+b15dcd50-3ff0-4910-b004-2f6842ebc8fa,Scales Fire,2024-07-24,Tehama,59.0,40.356228,-122.283667,North,True
+d9a0045f-b30c-490b-b181-5be460544947,Park Fire,2024-07-24,"Butte, Tehama",429603.0,39.7789,-121.76168,North,True
+55424dca-0bf0-48c6-a7d3-e892b8e7fafe,Horse Fire,2024-07-24,Modoc,13.0,41.742143,-121.304529,North,False
+763e1a5b-4887-40e0-8289-1b5deb8feb10,R-6 Fire,2024-07-23,Lassen,26.4,40.914833,-120.0485,North,False
+a40b4b2d-54ea-4aa7-8fa0-528c91bc8424,Flora Fire,2024-07-24,Sonoma,36.0,38.590922,-122.768983,North,True
+c1545163-959e-4258-848c-3ffde697345a,Pentz Fire,2024-07-24,Butte,40.0,39.638817,-121.680996,North,True
+20850293-7c71-4c60-8a88-678e79a05c7c,Hatchett Fire,2024-07-25,Tulare,18.5,35.99271,-118.934596,Central,False
+c6511dca-4499-4bd1-9699-d7ae0ab5a588,Acorn Fire,2024-07-25,Lake,151.0,39.140133,-122.87667,North,True
+1542dc82-a61e-40fe-b01b-33dc2dc26773,Lawton Fire,2024-07-25,San Bernardino,17.0,34.042687,-117.26745,South,True
+0b9dcedc-4ba1-41d3-bd28-e3f794253336,Macy Fire,2024-07-25,Riverside,145.0,33.656742,-117.383235,South,True
+2e22d229-d659-4405-ba5b-6218fa1d8e57,Flynn Fire,2024-07-25,Alameda,389.0,37.724532,-121.69605,Central,True
+dd43c38f-a57b-496f-a935-d4b2c2cee574,Victoria Fire,2024-07-26,Los Angeles,10.0,34.50523,-118.245656,South,False
+87afc01a-76e9-4e5a-84d0-1b4aa0ee6808,Lammers Fire,2024-07-26,San Joaquin,20.0,37.7146,-121.4764,Central,False
+27b6f459-94a5-4f7e-953e-65ad6e5475eb,Creek Fire,2024-07-26,Alameda,744.0,37.515462,-121.830534,Central,True
+058435b8-9372-466c-8073-fb8d34ba5ce0,Dockery Fire,2024-07-26,Fresno,20.0,36.573716,-119.601794,Central,False
+7f2f64d4-8a53-44a3-b2fd-043ce5857574,Cosgrove Fire,2024-07-27,Calaveras,12.0,38.222987,-120.802822,Central,True
+3f6feca8-33d6-4a2f-ac4f-163cd64c2821,Riley Fire,2024-07-27,Mendocino,12.2,39.418982,-123.590238,North,True
+c76f540e-925a-48a7-8451-ff02c3705b49,Museum Fire,2024-07-27,Riverside,21.0,33.856642,-117.204108,South,True
+85f2400b-f8c9-461b-9a89-8e90dccd5196,Walnut Fire,2024-07-27,Riverside,68.0,33.826534,-117.257982,South,False
+c3da896d-42a4-4fb1-abcb-cf17c701f03c,Walker Fire,2024-07-28,Riverside,65.0,33.731572,-117.393766,South,True
+a7788f97-1255-400c-95de-3f73d38eff78,Border 65 Fire,2024-07-28,San Diego,61.0,32.576716,-116.699961,South,True
+07012184-4968-49bf-af0b-5781e699efb6,Simpson Fire,2024-07-25,Fresno,47.0,36.98268,-118.61484,Central,False
+a899bdb4-c0c2-45d9-8310-39de98c4892a,Nixon Fire,2024-07-29,Riverside,5222.0,33.4773,-116.7805,South,True
+67dfa6fa-3981-43a8-bed6-038556f64840,Cougar Fire,2024-07-29,Tehama,9.1,40.002008,-122.404759,North,True
+ac21a214-0984-4fb9-98ed-0b812bd43bee,Carmen Fire,2024-07-29,Riverside,11.0,33.910649,-116.782856,South,True
+17e1886c-3b88-4b34-8e60-95fb5cd349de,Border 66 Fire,2024-07-30,San Diego,300.0,32.5736,-116.6961,South,True
+2174967f-fd0d-4114-b887-f9d87de74dcb,Italian Fire,2024-07-29,Fresno,46.4,37.1336,-119.394,Central,False
+9962f124-7701-443e-97b3-d6f64f5e673d,Pedro Fire,2024-07-30,"Mariposa, Tuolumne",3815.0,37.689773,-120.31848,Central,True
+6a7b4fc4-4246-4629-a001-f0a5e3bac50d,Plantation Fire,2024-07-17,Modoc,31.2,41.842269,-120.341894,North,False
+5036da8f-717a-4a81-88b2-8d719d2c19e3,Eagle Fire,2024-07-30,San Luis Obispo,11.0,35.7205881,-120.561774,Central,True
+cdbc2cd1-1679-4161-9235-df8e7137efa1,Borel Fire,2024-07-24,Kern,59288.0,35.515,-118.6836,Central,False
+a917a41a-20d6-4163-b82d-2568bcc94e8b,Pole Fire,2024-07-30,San Bernardino,300.0,34.413261,-117.172494,South,False
+4809d048-58f1-4e0e-af5e-59eaa93dc61c,Happy Fire,2024-07-16,Fresno,12145.0,36.850037,-118.738174,Central,False
+e5bfa9bc-cd0f-4475-8a2d-f48c1373a94d,Dino Fire,2024-07-31,Merced,15.0,37.068124,-121.213195,Central,True
+382cdef0-e558-48b1-bccb-4997878962ff,Alamos Fire,2024-08-02,Riverside,72.0,33.582198,-117.166941,South,False
+d34989e6-3964-42c4-a25a-05d0530bb505,Tahoe Fire,2024-08-03,Merced,22.0,37.353634,-120.507495,Central,True
+59e1a0fb-d5df-4c79-b35e-ff9bb3823b16,Burbank Fire ,2024-08-03,Los Angeles,75.0,34.172602,-118.475521,South,False
+67cb1820-f2c6-4b7e-a172-c23a87e84f3a,Franklin Fire,2024-08-04,Riverside,11.5,33.671261,-117.318087,South,True
+c0cdfdc9-d5e1-44b2-b95b-a8a6d8f1686b,Bella Fire,2024-08-04,Kern,500.0,35.633966,-117.970987,Central,False
+04f84ac3-d09e-4cd3-a78f-1c3a8e44c0c3,Gover Fire,2024-08-05,Shasta,11.7,40.393586,-122.176593,North,True
+d4df6b62-f791-4b72-a376-ff33d5c33901,Kimtu Fire,2024-08-05,Humboldt,14.2,40.08453,-123.807764,North,True
+ad2d133d-2af3-413d-9b4e-a916320b451e,Middle Fire,2024-08-04,Tuolumne,310.0,37.862367,-119.704567,Central,False
+b213ec11-15c6-495e-9e4e-01555ab35215,Edgehill Fire,2024-08-05,San Bernardino,54.0,34.1516679,-117.3043742,South,False
+f4d1a569-fee6-466a-8973-ed1a3cb91966,Town Fire,2024-08-07,Calaveras,10.0,38.217239,-120.833961,Central,True
+8a183a23-b0ac-4edc-9892-821b96b40597,Silver Fire,2024-08-07,El Dorado,41.3,38.7027118,-121.020844,North,True
+95290f3c-9c14-4249-9665-a14c14f29aab,Purple Fire,2024-08-07,Butte,10.0,39.46018,-121.35725,North,True
+4d9c178d-e086-42f4-b6b1-a931b5b2b2a9,Morrison Fire,2024-08-04,Tuolumne,30.0,37.9043,-119.615283,Central,False
+aad4f00a-f28f-414d-83d4-9e40976fea36,Valley Fire,2024-08-08,Madera,55.0,36.954837,-120.291882,Central,True
+f4b94fa8-a58e-4e0a-a566-71d35e3f8b6f,Canyon Fire,2024-08-08,Tuolumne,80.0,37.978113,-120.21464,Central,True
+b09307d2-1a45-473c-9734-9af5171a3e6d,Boise Fire,2024-08-09,Humboldt,12966.8,41.2522,-123.5113,North,False
+9d3c785a-73a3-4654-b0e9-b467a2b4252e,Blue Fire,2024-08-09,Solano,60.0,38.3073,-122.0501,Central,True
+32411b4b-22e3-442b-b783-dcacff114841,Cal Fire,2024-08-09,Kern,59.8,35.0307313,-118.364146,South,True
+ae054933-c432-48fc-8842-23614a7a3139,Mack Fire,2024-08-10,Riverside,63.0,33.822694,-117.282555,South,True
+575b3dff-3c7e-4915-ac34-d7174ba7f555,Summit Fire,2024-08-10,Calaveras,20.9,38.324942,-120.427903,Central,True
+cc78abb3-6b9f-4285-93c4-0466946916d2,Lower Fire,2024-08-10,Shasta,110.0,40.581893,-122.449341,North,True
+d9b21406-7000-42b7-bed6-7bd26a8d64a7,Blue Fire,2024-08-10,Kern,427.0,35.33324,-118.419612,South,False
+6cd5af98-a8ec-4d4b-aa64-ec6248c58096,Mission Fire,2024-08-10,Riverside,11.0,33.640118,-117.292525,South,True
+3e0f22ff-2ceb-4277-b4cc-cb5803cccea5,Meiss Fire,2024-08-11,Sacramento,108.0,38.427179,-121.054386,Central,True
+ef1fb5c1-e8f5-4445-a2bd-1979a652c897,Turbine Fire,2024-08-12,Kern,329.0,35.0200352,-118.3419912,South,False
+1b90265d-3400-4b35-a684-378a3acbdba4,Oso Fire,2024-08-12,Stanislaus,10.7,37.471329,-121.23737,Central,True
+379a65b6-ab70-44c9-bf5c-9e175516dddd,Reservoir Fire,2024-08-12,Lake,68.0,39.07015,-122.509941,North,True
+4e768968-bce1-45ea-b5f1-a28d75679300,Anita Fire,2024-08-12,San Diego,20.0,32.717599,-116.927749,South,True
+198ef9d9-1f09-44fe-bced-8640414f3f5e,Queenstone Fire,2024-08-13,Marin,18.0,38.043415,-122.562044,Central,False
+5f07097a-1deb-44b9-bf44-4a7b78c54749,Papa Fire,2024-08-13,San Diego,60.0,33.3073021,-117.368598,South,False
+b50cc0ce-29f2-4300-9014-747d94b7a5e4,Moon Fire,2024-08-13,Los Angeles,15.0,34.284624,-117.8406047,South,False
+5366f40a-04c4-4dda-859a-17cba19fade4,Coffee Pot Fire,2024-08-03,Tulare,14104.0,36.38857,-118.768,Central,False
+5e835ec5-e5aa-4fb7-bf45-0d437e73fcdf,Kahlon Fire,2024-08-13,Merced,17.1,37.181034,-120.32559,Central,True
+32a55d22-1435-4014-a3c9-9cdaaaadac9f,Bruns Fire,2024-08-14,Contra Costa,25.0,37.809344,-121.604861,Central,True
+8acc2c5c-d96a-4197-8b87-354bb9a6915f,White Fire,2024-08-14,Riverside,12.5,33.922735,-116.650391,South,True
+6710ee55-96da-4c8d-9e8f-db171fbf0bf1,Zarzo Fire,2024-08-15,Mariposa,103.0,37.630738,-120.313718,Central,True
+a9a1a8e3-50af-4478-9190-48e0923623c3,Waltz Fire,2024-08-15,Merced,85.0,37.349442,-120.238125,Central,True
+4440cc32-aa1c-4cc4-ab03-69f38c10775a,Marco Fire,2024-08-16,San Bernardino,65.1,34.475777,-117.463332,South,True
+4ebbd415-254c-4963-85cd-3d7a82833785,Pendulum Fire,2024-08-16,Kern,269.0,35.4189737,-118.8709169,South,False
+e78d33bf-bcc3-4312-8e67-75e226e7ad39,Cypress Fire,2024-08-17,San Luis Obispo,88.0,35.578845,-120.901571,Central,True
+28fb4b10-eb02-4c62-ae6e-cd0a94816fb9,Marysville Fire,2024-08-17,Butte,23.3,39.468991,-121.561366,North,True
+a79b5e83-a63d-4200-be50-3ebcada9298a,Hills Fire,2024-08-18,Madera,172.0,36.909429,-119.792619,Central,True
+e14709f8-b57c-4cb4-ab3d-1c8db55c1800,Grant Fire,2024-08-19,"Alameda, San Joaquin",16.0,37.740555,-121.585729,Central,True
+4f0d65a1-d601-4eb6-bd6e-3da7b6b272e9,Interlake Fire,2024-08-19,Monterey,22.0,35.8378,-121.038125,Central,True
+0cc5c422-569b-45ed-b166-cfd3cfa5f074,Livermore Fire,2024-08-19,Alameda,16.0,37.665174,-121.740217,Central,True
+9adc01e7-b88e-4c83-9be7-90e1c87a4ea8,Green Fire,2024-08-19,Alameda,6.0,37.7055278,-121.6971111,Central,True
+28e8a708-7f0c-48ed-a784-eba4e3b6d124,Railroad Fire,2024-08-19,Solano,60.0,38.193824,-121.8572856,Central,False
+63bee7bc-19c6-43d5-b004-563ffefa95dd,Quimby Fire,2024-08-19,Santa Clara,33.0,37.333444,-121.7338333,Central,True
+7de63eaa-38b5-4afa-a845-429ff6a1b18a,Bishop Fire,2024-08-20,San Luis Obispo,15.0,35.275553,-120.644048,South,True
+91e1c5d1-1ff2-485c-9f5e-cf9925208700,Rancho Fire,2024-08-20,San Luis Obispo,9.0,35.704967,-120.582252,Central,True
+a23de8e2-c318-48bb-8056-b0256fc21cf7,Grade Fire,2024-08-20,Santa Barbara,25.0,34.5337178,-120.195855,South,False
+bc27ec48-5efe-4806-929e-abd03c053e57,Winchester Fire,2024-08-20,Riverside,10.4,33.71271,-117.08414,South,False
+740b2301-9651-4a38-baa1-1a1a0d64448f,Amaral Fire,2024-08-21,Solano,11.0,38.252807,-122.171501,Central,True
+2738e71c-0c75-42ae-b308-41237e5cd310,Turner Fire,2024-08-21,Merced,15.0,37.372385,-120.959582,Central,False
+5daa1233-03e4-4b8f-938c-ccfd3971bde5,Canyon Fire,2024-08-21,Los Angeles,25.0,34.29046,-118.288398,South,True
+578eabb5-afe7-4558-814d-040343bf69e2,Ace Fire,2024-08-21,Calaveras,16.3,38.190649,-120.828003,Central,True
+17437fdc-6fd9-4132-95bb-7503ef251af6,Beach Fire,2024-08-22,Riverside,34.0,33.9689911,-117.49379,South,True
+6ce41fb6-2d1a-41d1-abdb-678ada7d66b1,Edna Fire,2024-08-22,Riverside,33.0,33.9009,-116.869456,South,True
+e4cb8cca-8bc1-4b99-b442-2478d9ccc1f9,Walmort Fire,2024-08-22,Sacramento,45.0,38.3809,-121.251908,Central,False
+b7c8c806-ca83-4f94-b343-6af19a3dac15,Far Fire,2024-08-23,Placer,12.0,39.037213,-121.312694,North,True
+dd8d3cf2-5fe1-4da7-9d5c-6a332b65f528,Chevelle Fire,2024-08-23,Tulare,26.5,35.805079,-119.053499,Central,True
+3072d494-4c71-4f31-af3e-6b20ab08421a,Refugio Fire,2024-08-23,Santa Barbara,86.0,34.506,-120.064,South,False
+03ea04f4-53d6-47a1-a553-ab52eba0ef5a,Motor Fire,2024-08-23,Los Angeles,11.0,34.6592518,-118.7548048,South,False
+cf3253e2-4f76-4773-b3fb-8165b83a3d41,Banning Fire,2024-08-23,Riverside,86.0,33.928939,-116.846198,South,True
+b1dd28a1-5757-4b62-83e2-71ec6e3a36ff,Proctor 8 Fire,2024-08-23,San Diego,27.0,32.675679,-116.92502,South,True
+245e918e-6df6-4096-be50-d9921df0e306,Benito Fire,2024-08-24,Fresno,17.0,36.730979,-120.360998,Central,True
+97a83444-c9d0-4fed-bf10-cf8650ce0efa,Wild Wash Fire,2024-08-24,San Bernardino,23.1,34.701134,-117.204094,South,False
+40dc98d3-a160-439b-ba3b-e969e0a201ef,Tenaja Fire,2024-08-25,Riverside,130.0,33.583553,-117.403313,South,False
+c52a7849-5237-4015-9f24-c69764f78c07,Echo Fire,2024-08-03,Mariposa,11.5,37.756167,-119.416517,Central,False
+e8b9c282-b3a6-48a3-ab48-e97a92615a25,Solar Fire,2024-08-25,Merced,22.0,37.115241,-121.033398,Central,True
+783fc0e6-ffd3-41a9-8ce5-843f092a007e,Park Fire ,2024-08-25,Riverside,15.5,33.7580149,-116.9496357,South,True
+32eb6c42-4a6f-4ce9-9b47-1ad496dddd45,Excelsior Fire,2024-08-26,Sacramento,38.0,38.524067,-121.279094,North,True
+d9d0b205-3d25-47eb-bdc1-40f5b6636e04,Pioneer Fire,2024-08-27,San Bernardino,22.1,34.452109,-117.077204,South,True
+78dac760-bdce-43dc-aa02-b1ca33472a30,Weller Fire,2024-08-27,Kern,78.0,35.5497,-118.958785,Central,False
+5a5fd941-d2c6-470c-9403-fa632a127c0d,Johnson Fire,2024-08-27,San Bernardino,15.0,34.4045559,-117.559695,South,True
+9617f448-9db9-4f9a-9192-688f939658cc,Keys Fire,2024-08-28,San Diego,18.0,33.2902,-117.0764,South,True
+a176fc51-c857-48c5-bba6-35fcc907de72,Gulch Fire,2024-08-28,Sonoma,19.0,38.233952,-122.520366,Central,True
+a3884db9-94ac-414f-883c-c71bcbf7c2e9,Silver Fire,2024-08-28,Calaveras,12.2,38.361834,-120.499717,Central,True
+b59f9cb4-566c-491f-99c1-262bf5f75999,Way Fire,2024-08-29,Kern,88.2,35.694044,-118.426716,Central,False
+18203802-22ca-41cb-8a32-366c82948168,Two Fire,2024-08-29,Sonoma,33.0,38.264246,-122.743925,Central,True
+03ab8b8e-1942-4f12-8401-e5af993ed822,Vasco Fire,2024-08-29,Alameda,16.1,37.777334,-121.71679,Central,True
+a8c7cd92-82ca-4482-bdfe-ec87a1f5b5c2,High Fire,2024-08-31,Tehama,45.0,39.993914,-122.560451,North,True
+66410b74-8cbe-402a-9092-4aa366831702,Minton Fire,2024-08-31,Riverside,22.0,33.758036,-117.112489,South,True
+9fe2d2a0-b5e4-49fb-8dde-7c623be9b040,Bichota Fire,2024-08-31,Los Angeles,3.2,34.25914,-117.856102,South,False
+ec0d1ada-cec3-4876-a613-6c4b9b3cae89,Union Fire,2024-08-31,San Luis Obispo,11.0,35.655361,-120.533933,Central,True
+f54c82c5-4429-4709-8ab9-ddf874e851c2,Armstrong Fire,2024-08-31,Contra Costa,19.9,37.838349,-121.632921,Central,True
+88b1e67d-6869-4259-b9b7-7eaaf817e2a8,Robert Fire,2024-09-01,Solano,48.0,38.207676,-122.156703,Central,True
+fed9e05e-5772-41f1-a4f0-9318519d2691,Record Fire,2024-09-01,Riverside,517.0,33.8126,-116.9476,South,True
+68ebf089-c0a0-4d90-a0d6-366a6d4d78be,Argyle Fire,2024-09-01,Monterey,91.0,36.015369,-121.129602,Central,True
+5b4a7dbe-b514-4994-ad30-92dbffb34d52,Bear Fire,2024-09-02,Sierra,3323.0,39.596704,-120.21859,North,True
+f2bce455-9fa7-4957-a9dd-17f05d8186f0,Centerville Fire,2024-09-02,Butte,59.0,39.73984,-121.69988,North,True
+0d339412-fd42-4037-94ba-6d1ce25ac3e9,Gabriel Fire,2024-09-02,Los Angeles,40.0,34.122607,-117.953154,South,False
+d83e6e6e-75c6-4deb-b026-50e59a5818a3,Hwy 152 E/ Rd 13 Fire,2024-09-02,Madera,40.0,37.083449,-120.310758,Central,False
+030f3dea-4803-45b0-8bca-bc9ad347439d,Hawk Fire,2024-09-03,San Luis Obispo,13.7,35.313339,-120.623763,South,False
+97520779-99f5-4001-85ce-4c5f5f48cd61,Boone Fire,2024-09-03,Fresno,17000.0,36.12175,-120.58848,Central,True
+b12acb92-61f8-43ef-8285-f243476588f2,Backus Fire,2024-09-03,Kern,41.0,34.876586,-118.248827,South,False
+8417ba5b-e0ba-41f5-b811-71a9cb477a6f,Chapman Fire,2024-09-04,Riverside,18.0,33.472372,-116.651385,South,True
+266dcba8-5dd3-467d-988f-a49f8166694b,Post Fire,2024-09-04,Riverside,264.0,33.773143,-117.297767,South,True
+8848b58e-de98-46b8-bf67-914b2bbf2587,Midway Rd Fire,2024-09-05,Merced,10.0,37.055082,-120.750881,Central,False
+576ee459-903e-4b71-a658-214034e031db,Dorado Fire,2024-09-05,Fresno,502.0,36.13751,-120.24039,Central,True
+cac520bf-e359-4f3c-a8ee-85510a476c67,Line Fire,2024-09-05,San Bernardino,43978.0,34.121119,-117.154705,South,False
+a8738494-879c-4588-a7c5-13a9419b2c9a,Pine Fire,2024-09-06,Mendocino,18.0,39.351831,-123.186117,North,True
+74364d0b-b018-41f3-b821-ac5be7306645,Cove Fire,2024-09-06,Riverside,15.0,33.758174,-116.738699,South,True
+45291c5b-03f9-417f-b120-480be9b60315,Canary Fire,2024-09-06,San Diego,25.0,33.44756,-117.40342,South,True
+ab16c24a-1523-416c-90ea-ac28798800c4,Canyon Fire,2024-07-20,Placer,752.0,39.089369,-120.952668,North,True
+accf266c-8516-45cf-9570-8cf180c86ae1,Church 2 Fire,2024-09-07,San Diego,39.6,32.700797,-116.357286,South,True
+317db5a2-a6f0-43b8-b1b1-1e90a60124d7,Roblar Fire ,2024-09-07,San Diego,1000.0,33.4088,-117.3623,South,False
+6f67d619-6533-4889-a740-c0d018ae9cda,Mill Creek 4 Fire,2024-09-07,Humboldt,25.0,41.1088,-123.6761,North,False
+f36370f9-c5e3-4a22-840b-aebc4652737e,Cotton Fire,2024-09-07,Fresno,314.0,36.639321,-120.30277,Central,True
+0d74ddd7-8a31-4014-8f25-d1e1eebca140,Boyles Fire,2024-09-08,Lake,81.2,38.92934,-122.61065,North,False
+81e678d0-6b80-4a16-b8a6-1ec5a4fe0ba0,Bridge Fire,2024-09-08,"Los Angeles, San Bernardino",56030.0,34.2396,-117.7625,South,False
+fff641dd-ef49-4e70-b423-e93ff0735437,Crozier Fire,2024-09-09,El Dorado,1960.0,38.82889,-120.6975,North,False
+0de2ba3a-b8de-447b-bd19-eced55f97497,Rice 2 Fire,2024-09-08,San Diego,20.0,33.353446,-117.135771,South,False
+482388dc-66e4-408d-bc60-01ce780ed0d8,Wicklow Fire,2024-09-09,Amador,63.0,38.361232,-120.814317,Central,True
+44d60d5a-522f-4c9f-ba55-ae09e9d2c973,Airport Fire,2024-09-09,"Orange, Riverside",23526.0,33.6676762,-117.566221,South,False
+5d2a9d0a-2883-4ad1-8dfc-35d9e9b5402e,Sunset Fire,2024-09-09,Riverside,54.0,33.917991,-116.91162,South,False
+aa8bcbc8-31af-4d8a-b0d8-9351974cf51f,Train Fire,2024-09-09,Kern,48.0,35.2659,-118.62193,South,False
+b84f3e58-3a60-4424-8ea9-3aa7a3d27c58,Apollo Fire,2024-09-10,Los Angeles,800.0,34.77011,-118.53335,South,False
+05edf868-2c42-4981-a7df-9f66f98800c3,Coyote Fire,2024-09-10,Riverside,20.0,33.803944,-116.30113,South,True
+a4abc467-5ae9-417d-b3e2-3d3469e698f1,Kelso Fire,2024-09-10,Alameda,22.0,37.7952949,-121.6060708,Central,True
+70f3bd6a-1888-4eb7-8a88-db21c81ba049,Willow Fire,2024-09-11,Contra Costa,62.0,38.0115396,-121.997014,Central,True
+02289a33-8abe-468b-93bf-55ef3ec7122f,Joshua Fire,2024-09-11,Los Angeles,30.0,34.50295,-118.045033,South,False
+65e96e18-3c2e-4211-a0f9-798f59264ef7,Alpaugh Fire,2024-09-11,Tulare,17.5,35.863675,-119.536893,Central,False
+f5edaa5c-7880-4608-a1e7-12a6571a3e3c,Quincy Fire,2024-09-12,Butte,85.0,39.48058,-121.42105,North,True
+47f8f0a7-6f42-4979-8030-0b0b6c60a9f4,Bell Fire,2024-09-14,El Dorado,12.0,38.545436,-120.840433,North,True
+43d81aa4-9deb-4235-bfdd-332cb4d60f16,Cougar Fire,2024-09-15,Sonoma,53.0,38.145843,-122.485218,Central,True
+61e2fd92-51f6-403e-8448-cc94014c5cc1,Ripple Fire,2024-09-15,Fresno,15.0,36.682583,-119.189459,Central,True
+0eabd5ea-c1e1-421a-a70a-12285cdaf62e,Rosa Fire,2024-09-16,Santa Barbara,20.0,34.59556,-120.35679,South,False
+77efe2f0-3028-4644-bb42-b2fa555fb32f,Executive Fire,2024-09-17,Tehama,58.4,39.93192,-122.307297,North,True
+d915cd6a-951f-473b-89e3-d75c5f47abd6,Phelps Fire,2024-09-19,Fresno,35.0,36.15407,-120.259824,Central,True
+ab5d40ea-130e-400d-9329-be910ce20dd6,Antonio Fire,2024-09-23,Sonoma,11.0,38.187148,-122.656105,Central,True
+2877ac5e-5f3c-45f5-bfdb-d39777b57f85,Plymire Fire,2024-09-26,Tehama,13.5,40.201159,-122.284309,North,True
+824367fb-ae02-4b05-a8cc-9b85fd03995c,Meiss Fire,2024-09-27,Sacramento,42.0,38.427179,-121.054386,Central,True
+2d3d58b3-520a-4751-8208-9e6266567369,Pinnacles Fire,2024-09-27,San Benito,16.8,36.493781,-121.147092,Central,True
+fbc44da8-44a9-47ac-8051-d7aa398df2e5,86 Fire,2024-09-27,Riverside,38.0,33.540008,-116.099893,South,True
+7f988847-1efa-42e3-95b8-b9d736bdddbb,Chase Fire ,2024-09-27,Kern,35.0,35.374332,-118.84398,South,False
+9a4f6a74-807d-4be5-bb55-c072f7600b83,Cindy Fire ,2024-09-28,Los Angeles,13.2,34.5352699,-118.1176558,South,False
+041dd61f-f516-421e-a295-8bdafe8fb5eb,Ridge Fire,2024-09-29,Santa Barbara,16.9,34.50334,-120.274,South,False
+e0d686b7-5bb7-41e3-af4e-e14123429236,Soda Fire,2024-09-30,San Luis Obispo,633.4,35.351479,-120.005229,South,True
+f32ee943-4fe5-4e0a-a1fe-ac02ea7501c6,Tiger Fire,2024-09-30,Amador,4.0,38.4546979,-120.49265,Central,True
+a32d77be-a62d-444a-9872-68f997469297,Lago Fire,2024-10-02,Los Angeles,25.0,34.497433,-118.616267,South,False
+f0d922b5-7a19-4fa6-b22e-356840bd12d5,Peak Fire,2024-10-02,Tuolumne,316.0,38.250731,-119.939391,Central,False
+9b8db758-3c0f-4e03-9bb0-de3c96a3154d,Bear Fire,2024-10-02,Humboldt,22.5,40.471128,-123.654313,North,False
+713872e7-d6bb-411f-a490-6a2fe8078c82,Felicia Fire,2024-10-03,Ventura,367.0,34.46437,-118.7641,South,True
+76ad692e-263c-4d74-95f7-01fc4308a49c,Ranch Fire,2024-10-03,Kings,9.5,35.854009,-120.08283,Central,True
+2f239059-a2df-4589-bf92-de59e79b5754,Glenhaven Fire,2024-10-04,Lake,417.0,39.026764,-122.718183,North,False
+cae6e64a-d5a1-4a13-9682-b49009f8aa63,Ruby Fire,2024-10-04,Kern,50.0,34.957874,-118.190532,South,False
+253e08bd-21fb-4fab-8a2c-7aab9f700290,Central 2 Fire,2024-10-04,Fresno,15.0,36.69212,-119.5922,Central,True
+ddf4e347-29bf-45c2-8e53-2120f3ceed5d,Wolf Fire,2024-10-04,Fresno,22.0,36.692574,-119.645931,Central,False
+0ec4424a-581e-40e4-b2b2-1a92503b45a5,Dutch Fire,2024-10-05,Nevada,28.0,39.227018,-120.834831,North,True
+6fb9c69a-49be-4edc-8a5f-96d49df32cb1,Two Mile Fire,2024-10-03,Colusa,10.0,39.218344,-122.153187,North,True
+ccc0846d-97a2-4031-bf61-b02df50ca6b3,Tuledad Fire,2024-10-06,Lassen,420.0,40.887485,-120.144717,North,False
+93d607c9-fc8d-4e3c-b19b-3feb61bb224e,Hambone Fire,2024-10-06,Siskiyou,14.9,41.281183,-121.652642,North,True
+1b69ebdd-1add-4f85-a9f9-47275bc5118e,Verjeles Fire,2024-10-06,Yuba,12.0,39.3574,-121.3681,North,True
+100b8102-e9f6-411f-9440-26b92b8ebe94,Wood Fire,2024-10-06,Humboldt,26.4,40.176118,-123.820482,North,True
+f75ae145-52cc-4e4e-ae7e-37007a29eca1,Posta 3 Fire,2024-10-07,San Diego,413.0,32.723782,-116.424495,South,True
+684041c4-6817-400c-96f5-22fedfdaf059,Cemetery Fire,2024-10-08,Modoc,56.4,41.19492,-120.94668,North,True
+958b27e4-3413-461d-b2f8-0a866707c9f0,Piney Fire ,2024-10-08,Monterey,225.0,36.378918,-121.563092,Central,True
+7930514e-cc59-4b33-b931-790e3c9d60bb,Bahrman Fire,2024-10-09,Riverside,110.0,33.555137,-116.683446,South,True
+930c1a59-da0b-4b83-a3ae-af875cb8fd55,Shoe Fire,2024-10-09,Shasta,5124.0,40.923444,-122.10167,North,False
+e9d7f3de-d031-42d9-8a43-50fa01a145b8,Miles Fire,2024-10-11,Riverside,23.0,33.733233,-117.441832,South,True
+41337847-3e75-4091-96cb-a992c9563a13,Marvin Fire,2024-10-13,Riverside,11.6,33.8185182621934,-117.076404666916,South,True
+c687c452-39bc-4e47-bcc1-aa809fc2ef79,Jack Fire,2024-10-13,Riverside,260.0,33.9239548,-117.0375417,South,True
+d5b0f558-7125-43f1-a400-bb5c8eb7fbe1,Canyon Fire,2024-10-15,San Luis Obispo,16.2,35.318949,-120.133664,South,True
+db413a52-db59-4a89-9509-cfdc7082822c,Snake Fire,2024-10-17,San Luis Obispo,8.0,35.375211,-120.435273,South,False
+a95ecf21-9dac-45c9-bb16-67b7796a3c6f,Maria Fire,2024-10-17,San Luis Obispo,80.0,34.98749,-120.430379,South,True
+df887f12-c34a-4487-aeb2-ab0f3788237c,Hay Fire,2024-10-18,Solano,869.0,38.3151744,-121.8584227,Central,True
+a3d4d931-1eee-40ab-a990-4e907f4321db,Keller Fire,2024-10-18,Alameda,15.0,37.7741494,-122.1569455,Central,False
+316917c5-f720-43df-8cd6-efe8d3a68fbc,Mission Fire,2024-10-18,Riverside,17.0,33.979878,-117.401904,South,True
+ab92e028-2483-4b95-93e6-76ff79061676,Lost Fire,2024-10-19,Fresno,13.0,36.03643,-120.182476,Central,False
+6115c00f-5f33-43e2-9c4b-9f964af393e2,Gilardi Fire,2024-10-19,San Luis Obispo,50.0,35.342748,-120.758104,South,True
+886f0cf7-2fb7-4625-8fd0-5ee36ff32a3c,162 Fire,2024-10-19,Glenn,60.0,39.4643049,-121.965973,North,False
+cb4f3767-abd3-4c41-a36c-97e10a79a2b0,Dove Fire,2024-10-19,Kern,1000.0,35.45554,-118.1033,South,False
+b3daa0d0-d783-4551-8a29-c76e0f29a643,Pedley Fire,2024-10-19,Riverside,15.0,34.017513,-117.479583,South,True
+6417486d-65c9-46ef-9c66-09a224aae0d4,Iowa Fire,2024-10-21,Yuba,38.0,39.293028,-121.48061,North,True
+6a1188d5-5785-4ae8-b303-cc53d3f18104,Coalinga Fire,2024-10-24,Fresno,5.3,36.281579,-120.300799,Central,True
+a36e624c-126e-4ca7-9444-d5d0edaace57,Golden Fire,2024-10-24,Riverside,40.0,33.443458,-116.87992,South,True
+0fbfd3a0-c425-4a0e-a7ae-831220e20166,Riverview Fire,2024-10-24,Santa Barbara,64.1,34.62078,-120.259123,South,False
+eea01808-482f-4684-974f-a2b4e9608cf4,Lost Fire,2024-10-26,Fresno,15.0,36.048799,-120.164271,Central,True
+0e052869-ee1a-4358-8f0f-179baea54b3b,Alray Fire,2024-10-26,San Bernardino,15.6,34.35491,-117.467864,South,False
+cbff3a6b-6540-405f-a6ea-8e554042a20f,Campbell Fire,2024-10-28,Tulare,524.0,36.229517,-118.858046,Central,True
+3b90a126-3830-4950-8136-ef8684706a31,Hog Fire,2024-10-30,Tehama,40.0,40.24402,-121.972909,North,True
+cea84acc-7922-4e0e-b8ad-1df4819eb573,Quarry Fire,2024-10-31,San Diego,10.0,32.69011,-117.01352,South,False
+bb43ada8-6aba-4e9d-a1c9-b901804b5622,Montezuma Fire,2024-10-31,San Diego,37.0,32.77126,-117.09495,South,False
+f5de79a3-7bf4-461b-a6d6-b16219a3027f,Gaylord Fire,2024-11-03,Tehama,47.0,39.925884,-122.132235,North,True
+fdb3f801-7382-42c9-8377-57beef2432f2,Wolf Fire,2024-11-04,Riverside,25.0,33.886528,-116.90239,South,True
+dbf89663-4a51-4869-aabd-9b3b49661af5,Lake Fire,2024-11-05,Trinity,44.0,40.342148,-123.420067,North,False
+f78e6fd0-c260-486c-98b4-620938406a45,Mountain Fire,2024-11-06,Ventura,19904.0,34.3189,-118.9689,South,True
+698b289b-437c-4961-b187-c1f03a8edbe6,Broad Fire,2024-11-06,Los Angeles,50.0,34.033917,-118.704833,South,False
+57d63840-b05a-414b-ba25-27d8403302d5,Valley Fire,2024-11-06,Shasta,10.8,40.432155,-122.426405,North,True
+98ef38c2-a266-4900-9430-bc73c8c36e83,Lemon Fire,2024-11-06,Tulare,40.0,36.393723,-119.011663,Central,True
+98160dda-7fdf-4765-995e-d8fb35460979,Horseshoe Fire,2024-10-30,Inyo,4537.0,36.496333,-118.139117,Central,False
+18551530-3992-4731-9133-186480d092b2,Frenchman Fire,2024-11-07,Los Angeles,94.0,34.615371,-118.749654,South,False
+4c5759f6-e259-43d7-91db-0d21828ffb07,Santa Lucia Fire,2024-11-07,Santa Barbara,125.0,34.691118,-120.501728,South,False
+df5eebdf-6814-41e1-ac31-0b4baebfd5fa,Garden Fire,2024-11-08,San Diego,48.0,33.33393,-117.18097,South,True
+23f4bb39-1e52-4d25-8f39-8ac42edcdc8d,Resort 2 Fire,2024-11-08,San Diego,24.9,33.286514,-116.64017,South,True
+ce14cca7-d5c4-4882-9008-d9b5493406fa,Waucoba Fire,2024-11-11,Inyo,8.0,37.0211,-118.007,Central,False
+c5c7b82d-ff26-4aaf-ae25-692c281396c0,Bull Fire,2024-11-12,Kings,11.0,35.96313,-119.966199,Central,True
+042df069-7226-4d37-877b-3371902356a8,Eternal Fire,2024-11-13,Lassen,20.0,40.361854,-120.446162,North,True
+01c51255-f075-4460-9639-6105599ed000,John Fire,2024-11-14,Merced,12.6,36.862905,-120.781992,Central,True
+45775a15-671d-4ea1-868b-25ef4f487a28,Kamm Fire,2024-11-16,Fresno,10.0,36.531149,-120.485099,Central,True
+42e08471-48c0-426e-961f-07542259f9c0,Sandy Fire,2024-11-17,Monterey,23.4,35.956529,-120.654725,Central,True
+c0397710-317a-4c96-82e7-f1e409e94d96,Brauns Fire,2024-11-20,Calaveras,50.0,38.205892,-120.730521,Central,True
+d3452156-04ed-47d1-ae1a-3bb6c5478310,Millar Fire,2024-11-20,San Diego,11.0,32.72754,-116.93722,South,True
+e504cc42-2a53-48fc-bcad-a8ae6199bd34,Hidden Valley Fire,2024-11-20,Riverside,45.5,33.963907,-114.513662,South,False
+93b20c9d-a07e-4127-a8c9-3c342d2544f2,Duck Fire,2024-11-21,San Joaquin,73.4,38.00025,-120.944749,Central,True
+ee8b1361-f3a8-4d56-a043-d54bbd3e3d4e,Michigan Fire,2024-11-21,Amador,24.1,38.379304,-120.986172,Central,True
+f20ead25-443a-4527-8f1e-d8947f8b4e24,Broadway Fire,2024-11-21,Monterey,57.0,36.203824,-121.141238,Central,True
+18caa406-cd3d-4080-88c6-74ba37a456cf,Canal Fire,2024-11-22,Madera,34.0,37.051003,-119.926528,Central,True
+5d5a2374-c01e-4d87-9cf5-71dd9cce0c9a,Border 77 Fire,2024-11-23,San Diego,98.1,32.5891998,-116.9079487,South,True
+3d2b78af-b20b-4aaa-8f93-9ac3097cd705,Canyon Crest Fire,2024-11-28,"Riverside, San Bernardino",254.0,34.034077,-117.481178,South,False
+6f1c6068-575e-4301-aa6f-d4b66d8c3da6,Derrick Fire,2024-12-02,Fresno,74.0,36.443544,-120.419992,Central,True
+54e9ee49-0c28-4477-8c29-b46738b07b78,Franklin Fire,2024-12-09,Los Angeles,4037.0,34.06343,-118.69642,South,True
+79847059-1dc0-4c33-8dec-750d312742a7,Rogers Fire ,2024-12-10,San Bernardino,10.0,34.6492,-117.3543,South,False
+d64ada14-14ac-4ef6-a77b-495b6b17136f,Addie Fire,2024-12-14,Kern,30.0,35.27248,-119.61551,South,False
+6d5fa9cd-13a8-4f93-8a28-de9895dc9a30,Soto Fire,2024-12-17,Riverside,25.0,34.002023,-117.440844,South,True
+c991981e-892b-449a-b467-b5f742a4e9b1,Soda Fire,2024-12-21,"Kern, San Luis Obispo",419.0,34.9868,-119.477,South,False
+8cce41e0-a556-4472-b351-9d835122e9dc,Quail Fire,2025-06-04,Shasta,16.0,40.542584,-122.274206,North,True
+e2f7d285-7b47-40c0-802e-b7de9e51da56,Oak Fire,2025-01-01,Santa Barbara,42.0,34.883723,-120.246601,South,False
+4eef0191-65aa-46a0-8227-d1553896a5b0,Border Fire,2025-01-01,San Diego,25.0,32.59853,-116.82817,South,False
+abfed7a3-794a-4294-9852-43176dcbc18a,Palisades Fire,2025-01-07,Los Angeles,23448.0,34.07022,-118.54453,South,True
+dbfa574e-1b10-4467-b5e5-7d1c06ebc8dc,Eaton Fire,2025-01-07,Los Angeles,14021.0,34.203483,-118.069155,South,True
+ed36cf94-75d8-43f6-913a-d15646907311,Hurst Fire,2025-01-07,Los Angeles,799.0,34.32533,-118.478134,South,False
+c3e0b57e-f5b9-41e0-b9ec-eb524797c874,Tyler Fire,2025-01-08,Riverside,11.0,33.706565,-116.164126,South,True
+c2159108-ab33-4b74-8ef1-3706df7aecda,Woodley Fire,2025-01-08,Los Angeles,30.0,34.17973,-118.47438,South,False
+8ea1537d-2560-4d08-bfe0-060cf5275e54,Olivas Fire,2025-01-08,Ventura,11.0,34.244456,-119.2567768,South,False
+83adc92b-bd6c-458a-a2b1-43b3ee2c27b3,Lidia Fire,2025-01-08,Los Angeles,395.0,34.4408,-118.2433,South,False
+3b0d8af8-f3c9-4629-8735-641d9f6af3e7,Sunset Fire ,2025-01-08,Los Angeles,42.8,34.1105,-118.3536,South,False
+98dad47e-805e-4300-8220-c908df687b4b,Kenneth Fire,2025-01-09,"Los Angeles, Ventura",1052.0,34.185198,-118.66991,South,False
+a93eab36-e8a3-4a4e-be4d-2372e3ba4957,Archer Fire,2025-01-10,Los Angeles,19.0,34.3087,-118.5111,South,False
+11055429-59f4-49dc-b759-a0c0d1225efc,Auto Fire,2025-01-13,Ventura,61.0,34.23661,-119.20224,South,False
+8a3dcaf5-4724-4176-83d4-08f96c79ffb6,Scout Fire,2025-01-14,Riverside,2.0,33.989,-117.3887,South,True
+6c143c7e-d33c-4d0b-b434-d33a13705328,Little Mountain Fire,2025-01-15,San Bernardino,34.0,34.154384,-117.32064,South,True
+db6f387b-2654-44a6-815e-20491c5a37a2,Lilac Fire,2025-01-21,San Diego,85.0,33.30932,-117.152114,South,True
+74af6e1b-0ca9-4094-869d-ecae0a778cfb,Pala Fire,2025-01-21,San Diego,16.8,33.363226,-117.162897,South,True
+6bb588ff-4f53-492f-9e3a-1ff5900f6345,Friars Fire,2025-01-21,San Diego,3.0,32.7702,-117.1698,South,False
+8dcc0ed8-641f-4b85-b853-9ed4473f5e51,Ncfr3 4 Fire,2025-01-21,San Diego,80.0,33.299921,-117.174205,South,False
+b8b66c83-2a4d-495e-b51c-6dc071ddaa5a,Clay Fire,2025-01-21,Riverside,39.0,33.96682,-117.47055,South,True
+7eee0dc7-7020-4a86-9be7-82b084f105d9,Center Fire,2025-01-22,San Diego,7.0,33.001,-117.0887,South,False
+bf194e6a-78cb-46bc-849b-567bceaabbb6,Hughes Fire,2025-01-22,Los Angeles,10425.0,34.553008,-118.56687,South,True
+0434262e-c6ca-4232-a2b4-ad0f5589b036,Sepulveda Fire,2025-01-23,Los Angeles,45.0,34.0968,-118.47541,South,False
+d45df9b2-8dc5-4d88-864b-f3a842c8a2fc,Laguna Fire,2025-01-23,Ventura,83.0,34.1655,-119.059,South,False
+a9719e0a-db5d-48d4-895c-5b096ae1802d,Border 2 Fire,2025-01-23,San Diego,6625.0,32.5947,-116.8437,South,True
+22ec23e5-b380-4ee4-942f-26c12a4576d7,Gilman Fire,2025-01-23,San Diego,2.0,32.8622,-117.237,South,False
+a79b51d3-9ae7-4ec3-a8ca-9f733b89df9a,Gibbel Fire,2025-01-23,Riverside,15.0,33.708601,-116.964339,South,True
+460e65e4-366e-46d1-8729-7d1756fca41a,Rosa Fire,2025-01-29,San Luis Obispo,105.0,35.303682,-119.982524,South,True
+6d86f896-f2e9-4189-b816-239b65f58d26,Cross Fire,2025-02-09,Monterey,16.1,35.945458,-121.117684,Central,True
+06a7c71b-03ff-4c7b-aff8-1d8bcf3c9def,Penny Fire,2025-02-26,San Diego,9.0,32.922111,-116.475667,South,False
+55e18040-1f91-4e09-9c4a-d46c149c917f,Ranch Fire,2025-03-08,San Bernardino,60.0,34.643056,-117.351944,South,False
+14822539-1d7f-48be-b38f-b19bcb0d742f,Range Fire,2025-03-12,Santa Barbara,14.2,34.738888,-120.574436,South,False
+d8b9c4f8-d96c-43d3-bf53-a97420332b75,Aha Quin Fire,2025-03-12,Riverside,15.5,33.732521,-114.510789,South,False
+e9a1b964-9bff-443e-aa89-f8f933c66bd6,Buchanan Fire,2025-03-24,Riverside,25.0,33.525303,-116.100296,South,True
+014151c4-c77d-4fe5-9ffc-d90909ed8f4b,Silver Fire,2025-03-30,Inyo,1611.0,37.399684,-118.352523,Central,True
+8f9c92f4-ea71-44cd-aeac-a88c3c358213,Wild Fire,2025-04-01,Fresno,37.0,36.72005,-120.387063,Central,True
+d4fd55a5-d2bc-4b99-bc11-7284ece809a9,68 Fire,2025-04-02,Riverside,13.3,33.554725,-116.07895,South,True
+59f47699-1014-4dc6-9349-7c1372e64221,Hillcrest Fire,2025-04-07,Kern,14.0,35.38229,-118.90064,South,False
+56ea5974-d922-41cf-9cf6-ef7372a32b44,Wildrose Fire,2025-04-08,San Bernardino,15.0,34.7001802,-117.1823536,South,False
+0001934f-901f-40aa-93f2-017d7debbcef,Lake Fire,2025-04-13,Del Norte,10.0,41.869329,-124.185699,North,True
+7a358a73-e272-4675-9046-9cc2c9fca091,33 Fire,2025-04-15,Kern,11.3,35.120005,-119.43823,South,False
+6a2b37ec-72e0-4e4f-8836-7176f05a9f62,Boyd Fire,2025-04-17,Imperial,15.0,32.9021295,-115.2930033,South,False
+b6bba77b-4892-4f29-832b-04a58a1ba9b1,Canyon Fire,2025-04-18,Merced,26.0,36.991952,-120.908311,Central,True
+00e82f13-a668-4fac-96e5-87db742562f4,Panoche Fire,2025-04-20,San Benito,29.3,36.656093,-120.876101,Central,True
+d01f8246-e27f-421e-b342-58d949af2209,Sandy Fire,2025-04-23,Merced,21.0,37.185799,-120.513485,Central,True
+805b0f33-c6d9-4aa4-b3c1-e067b490bed6,Laporte Fire,2025-04-23,Yuba,15.0,39.516462,-121.19237,North,False
+f2a9ea76-12dd-4bda-847e-44c747f70e08,Church Fire,2025-04-24,Riverside,50.0,33.638422,-116.142626,South,True
+bdc85ac3-5b32-41f9-9731-2ed55ae7fb8f,Reef Fire,2025-04-25,Kings,346.0,35.813704,-120.014805,Central,True
+e6656c72-2905-43bb-b838-74c36adcd257,County Fire,2025-04-28,Siskiyou,15.0,41.92216,-121.3501,North,True
+3edb01e6-4e6b-4560-8309-857931f2d0d4,Felipe Fire,2025-05-01,San Diego,50.0,33.098585,-116.470729,South,True
+eb2e3d29-afa3-4e95-8393-7a2580e337ad,Eastman Fire,2025-05-02,Madera,9.8,37.2304128,-119.9868107,Central,False
+c48978b9-c4c7-4101-b9c1-1fb310574e55,Carroll Fire ,2025-05-04,Sacramento,90.0,38.350603,-121.398847,Central,False
+5227a3b1-2574-449d-a60d-2c3f3a791c19,Pioneer Fire,2025-05-04,Tehama,68.0,40.2367915,-122.4158944,North,True
+29ba0d62-b0a1-456b-b45a-3a903e11533d,Putah Fire,2025-05-05,Solano,16.8,38.492882,-122.004577,Central,True
+5798325d-b91c-42eb-a9bd-159d52cbd8db,Matthew Fire,2025-05-06,Nevada,10.2,39.067758,-121.273365,North,True
+a7823000-b882-4363-8cae-d92340e14a8b,Springs Fire,2025-05-06,Tulare,1817.0,35.817188,-118.954931,Central,True
+3a26f52a-e198-480a-98bb-6a6f1caf3fc5,Scarlet Fire,2025-05-08,Fresno,66.0,36.6034,-120.3885,Central,True
+6f61252e-c7f6-4c2b-b445-ffb1a666515d,Anchor Fire,2025-05-09,Fresno,43.5,36.704866,-119.30285,Central,True
+059fbe95-ec41-4a58-9b48-475061f42517,Grande Fire,2025-05-09,Stanislaus,12.9,37.462643,-121.183569,Central,True
+e6937d67-d13e-4941-8079-559703c0660d,99 Fire,2025-05-09,Butte,32.0,39.55236,-121.688719,North,True
+34d330e6-6eab-4527-b350-3616b17fcff0,Cherokee Fire,2025-05-10,Tulare,20.0,36.4213337,-118.9149505,Central,True
+f9dd207d-0f51-449a-882d-7aa6aa1eaf7c,Pozo Fire,2025-05-10,San Luis Obispo,86.0,35.4018646,-120.1997983,South,True
+01fa37af-7ca8-4d5a-bdfc-60888a4b444f,Catlett Fire,2025-05-10,Placer,175.0,38.846183,-121.407882,North,True
+27d27175-c7e1-4a5d-8e98-b4b29201da28,Energy Fire,2025-05-12,San Luis Obispo,43.0,35.351787,-120.040599,South,True
+15127f35-1f17-42c2-8137-56ece7061ba0,Sapphire Fire,2025-05-12,San Bernardino,10.0,33.954739,-117.702445,South,True
+d3ba42d8-d13d-4040-9edc-5c1f44522f44,Robinson Fire,2025-05-13,Merced,120.0,37.498636,-120.44704,Central,True
+805b2240-1e96-4920-8bea-b4ae44005640,Hansen Fire,2025-05-13,San Joaquin,16.0,37.719785,-121.53522,Central,True
+a7e25ed4-93bb-423c-89cf-64b48afbd1e0,L7a 2 Fire,2025-05-13,Merced,120.0,37.493638,-120.445783,Central,True
+48f09db4-0701-48f1-88b5-12bcea02289e,Duck Fire,2025-05-14,San Joaquin,68.0,37.944835,-120.928401,Central,True
+f7e153f3-91da-4cc3-a33b-dd7783c36a02,Toro Fire,2025-05-14,Riverside,27.8,33.757845,-117.345037,South,True
+0ae5bd29-1d0f-4a1e-b1cc-400386f7d1b8,Globe Fire,2025-05-15,Santa Barbara,27.0,34.886238,-120.593673,South,False
+68839891-cd6f-4a9a-9d7e-aef108232cf4,Baxter Fire,2025-05-15,Riverside,59.5,33.610162,-117.149827,South,True
+7704bb91-db3a-4a24-b125-1b0e689fca4e,Acampo Fire,2025-05-15,San Joaquin,22.1,38.148511,-121.040983,Central,True
+1d662ad8-9166-4cf7-a7ff-cc2e6f8d35f1,White Fire,2025-05-15,Merced,23.4,37.244386,-120.198126,Central,True
+d70f377b-58e9-419a-bf5b-00117e270fac,Washoe Fire,2025-05-16,Fresno,25.0,36.652363,-120.460299,Central,True
+d868ae36-7e0e-4d19-a189-ad934b180a95,Academy Fire,2025-05-16,San Diego,49.0,33.0859909,-116.9455267,South,False
+b85fdc63-f8c9-4746-8091-f0e459a2e6cc,Kahlon Fire,2025-05-17,Merced,18.5,37.187714,-120.333898,Central,True
+c6b55ce4-48c8-4027-978b-b880b4dfd5b5,Nella Fire,2025-05-17,Merced,535.0,37.0462978,-120.9680028,Central,True
+1191b16b-f398-4545-9827-674ed99b1f05,Idria Fire,2025-05-17,San Benito,330.0,36.543667,-120.835667,Central,True
+6e547ca0-c187-4a01-9ec8-4104fdd45566,12th St / B St Fire,2025-05-17,Fresno,10.0,36.630347,-119.320298,Central,False
+35d0844e-0ceb-420f-b267-ab22d3afb4df,Jacobs Fire,2025-05-17,Fresno,15.0,36.639031,-119.313661,Central,False
+a6ce84c1-8ced-46b6-a5a1-501b7890dff6,Adams Fire,2025-05-17,Fresno,30.0,36.631825,-119.317698,Central,False
+70033b2a-f28f-4545-b1a4-fd29950a3c9d,Grange Fire,2025-05-18,Stanislaus,30.0,37.6693899,-120.4395747,Central,True
+481e4ea4-bbed-4ac9-8d4d-a09787de9d08,Sunset Fire,2025-05-18,Placer,65.0,38.824583,-121.349272,North,True
+9666b843-8126-4a70-a753-93711f782529,Corn Fire,2025-05-18,Fresno,26.0,36.661361,-119.14466,Central,True
+d11d8cdb-f0c4-487b-8a1d-bf9e0a64b355,Panoche Fire,2025-05-18,Fresno,27.0,36.63874,-120.624598,Central,True
+b0eaba5c-1bf5-4123-aa6e-26c212bd596e,Democrat Fire,2025-05-18,Kern,1700.0,35.479027,-118.7094208,South,False
+be3d405d-c19a-4c9e-9f17-5284a710d9d8,Walnut Fire,2025-05-18,Contra Costa,51.2,37.874694,-121.69861,Central,True
+e291bb03-c0ad-411c-b616-4327c9032095,Gunsmoke Fire,2025-05-18,Tehama,10.2,40.1624,-122.5868,North,True
+ab3eab9f-862e-47f1-803a-243507ea128c,Jaw Fire,2025-05-19,Kern,4327.0,35.3158,-118.2225,South,False
+7660065b-dc72-49fa-a5d4-c25f29f5f12d,Spring Fire,2025-05-19,Siskiyou,12.0,41.33512,-122.32687,North,False
+e3bc74fc-b0a6-4580-9a6e-4988f3e15376,Phillips Fire,2025-05-20,Merced,20.0,37.03473,-120.818154,Central,True
+741b7993-0acd-4942-8bd2-7e6984bc48f6,Cunningham Fire,2025-05-20,Merced,201.0,37.344921,-120.25151,Central,True
+5ab32f4d-a6a0-4e9f-9689-f55b7a2c03cf,Crossing Fire,2025-05-20,Riverside,126.0,33.466549,-116.8260846,South,True
+45da254c-b880-463d-b7c0-8b3daa08d8a0,Sargent Fire,2025-05-20,Monterey,12.7,35.952527,-120.859456,Central,True
+5d4edc6a-7049-47c8-b977-11faf06889a1,Mission Fire,2025-05-20,Merced,53.8,37.27341,-120.451639,Central,True
+a92539ed-ed8f-4143-9f1a-2fb40672d144,Auburn Fire,2025-05-20,San Bernardino,54.2,34.590737,-117.465727,South,True
+1582c12d-e5c7-4901-b173-9b41b056445e,Sierra Fire,2025-05-21,Riverside,20.1,33.847742,-117.461546,South,True
+6dcb6454-eea6-4f54-99c9-a8048d57f06d,Creston Fire,2025-05-22,San Luis Obispo,14.0,35.564837,-120.560704,Central,True
+3862596b-1d06-4879-98a5-764e88524db6,Dan Fire,2025-05-22,Merced,100.0,37.244432,-120.670161,Central,False
+9ba4bf27-e4d6-4055-8d65-9f2162ae9287,Midway Fire,2025-05-22,Alameda,261.0,37.71488,-121.561663,Central,True
+c8d4f29a-e833-49e9-a905-f02af3a6205e,Inn Fire,2025-05-22,Mono,728.0,38.009312,-119.156506,Central,False
+9962bc8d-5341-4f8e-a271-78d1d9a64c12,Orange Fire,2025-05-22,Fresno,15.0,36.624674,-119.322692,Central,False
+117f74f1-b674-4ad1-90ac-de4958715559,Spence Fire,2025-05-23,Yuba,58.2,39.118918,-121.331078,North,False
+8d927633-20e5-4938-871e-8903dec1045f,Guadalupe Fire,2025-05-23,Santa Clara,14.8,37.2106583,-121.8947894,Central,False
+0f25abe3-087f-43cc-8523-7f8830f359d7,Pluto Fire,2025-05-24,Siskiyou,12.0,41.573333,-122.295,North,True
+1594de54-e7b8-48ea-8869-ece45db609e9,Southside Fire,2025-05-24,San Benito,10.6,36.77321,-121.345501,Central,True
+d882a22e-f9b8-43c9-a378-bfe462e34f4c,Rifle Fire,2025-05-24,Fresno,19.1,36.944525,-119.676186,Central,True
+810ed9c5-010c-4149-ad21-4afaa724d944,Milpas Fire,2025-05-24,San Bernardino,43.2,34.413935,-117.102917,South,True
+ca0402e9-9abd-4463-8187-074d9fcab146,Gun Fire,2025-05-25,Fresno,11.0,36.622453,-120.657656,Central,True
+abe10547-4150-4df1-b847-87af8feddf72,Lake Fire,2025-05-26,Stanislaus,28.0,37.648407,-120.492179,Central,True
+f5d6e65b-19e4-4ca3-83fb-f7c3f8bfafe7,Pecan Fire,2025-05-26,Fresno,14.0,36.611351,-119.43763,Central,False
+f9ef205c-d2ea-4edb-9705-9840cb30cdb1,Cherry Fire,2025-05-26,Solano,52.0,38.34346,-122.016511,Central,True
+3bad40df-622b-4172-8bd5-79f5b95816bf,Orange Fire,2025-05-26,Tulare,10.0,36.60254,-119.296,Central,False
+6b89b685-6a60-49dd-81ea-f33ec5dfa215,Run Fire,2025-05-26,Madera,420.9,37.08447,-119.99113,Central,True
+27998576-98a2-4a2d-bc1a-afdf09066ecb,65 Fire,2025-05-27,Kern,30.0,35.46115,-119.08242,South,False
+b95a33a4-0367-4ea4-95bd-08be90b94fa5,Belmont Fire,2025-05-28,Fresno,75.0,36.749107,-120.373279,Central,True
+78a75770-7abe-41cb-be5b-98b04750d43f,Juniper Fire,2025-05-28,Siskiyou,49.0,41.5892356,-122.3472513,North,True
+f24fc520-d285-4223-ace6-e46b93bd26d0,Stadium Fire,2025-05-28,Fresno,30.0,36.613311,-119.322764,Central,False
+5ae072be-edb9-4553-afd2-ef8d0108a63d,Paloma Fire,2025-05-29,Merced,31.0,37.396908,-120.460411,Central,True
+588fcef3-7626-44c3-ab26-83f2ef19111c,Frazier Fire,2025-05-29,Kern,105.0,34.8229,-118.9121,South,False
+06178d7d-8293-470d-86d4-98ffa4d97586,Grubbs Fire,2025-05-30,Butte,10.4,39.444691,-121.45917,North,True
+6292b9d7-ea32-4342-b869-c04244c71224,Hensley Fire,2025-05-30,Madera,24.0,37.100283,-119.883749,Central,True
+a1a24bab-e19d-49d5-a3f2-46281022f261,Eureka Fire,2025-05-30,San Bernardino,214.0,34.0618164,-116.3269976,South,False
+dcafbf03-7e3d-452e-ba19-51f201392e69,Emily Fire,2025-05-30,Los Angeles,10.0,34.7561047,-118.46498,South,False
+1f30d922-c369-4462-b736-d7148c82c029,Henderson Fire,2025-05-30,San Diego,256.0,33.3803841,-117.0608758,South,True
+bce3d832-a999-4314-8f5d-dec78b6b8a2a,State Fire,2025-05-31,Riverside,10.3,33.799855,-116.972054,South,False
+66725740-7447-4122-97a8-185c6a949f9f,Coyote Fire,2025-05-31,Lassen,21.6,40.4095336,-120.526195,North,True
+e8ea496f-b48e-4c0e-aa43-d7fee5dcd8f2,Mccabe Fire,2025-05-31,Merced,15.0,37.125121,-121.088612,Central,False
+b3bc4084-0e2f-4f6f-8075-7bde64d7dc8c,Round Fire,2025-05-31,Ventura,2.0,34.709092,-119.336243,South,False
+c1e1567d-4ce5-427a-9070-7be99a793ce3,Cove Fire,2025-05-31,Fresno,14.0,36.63234,-119.3495,Central,True
+4c572138-64a7-4bba-ae74-4b5ed8e78df8,Reading Fire,2025-06-08,Trinity,47.4,40.6399341748998,-122.944781275904,North,True
+bf459045-cd6d-46ca-b6b5-7c3383132dad,Rose Fire,2025-06-02,Fresno,1200.0,36.60343,-120.178698,Central,True
+be139824-1afe-4cb0-92fd-83eca05e577b,Cottonwood Fire,2025-06-02,Siskiyou,19.4,41.923333,-122.566666,North,True
+04517066-44b3-4ba0-aab6-be990571c73e,Rector Fire,2025-06-02,Fresno,56.0,36.7665646,-119.238331,Central,True
+6f67ec22-c9db-4f85-af9f-1d65c8102b7c,Vista Grande Fire,2025-06-02,Solano,62.0,38.276076,-122.0643336,Central,True
+05855e72-f24b-494c-b816-1c4c54193111,Ford Fire,2025-06-03,Fresno,75.0,36.7485076,-119.3741071,Central,True
+fb704e26-37b6-4832-a15a-b7630d6438b6,Fort Fire,2025-06-04,Kern,389.0,34.8892431,-118.920401,South,True
+4bf75173-5605-4990-8525-233af5de2f70,Juan Fire,2025-06-05,San Luis Obispo,24.2,35.386609,-120.1656,South,True
+e46c8db3-3b39-463e-90f6-3a805431af3e,Fink Fire,2025-06-05,Stanislaus,12.5,37.39594,-121.145689,Central,True
+ebae5593-bef6-47e4-b2a2-5762997ad972,Grade Fire,2025-06-05,Monterey,7.1,36.520325,-121.757033,Central,True
+95855b3f-ff88-45cd-8de6-86fa973ac967,Jack Fire,2025-06-05,Kern,50.0,35.708223,-120.157902,Central,False
+1d4b5639-9ac4-42de-8f20-9884ed8f6657,Sabe Fire,2025-06-05,San Benito,16.7,36.800358,-121.274403,Central,True
+d8c67864-71fe-44f7-b36c-0e18df46af61,Perez Fire,2025-06-06,Fresno,20.0,36.766702,-120.384115,Central,True
+89f1e05a-5652-451a-8c41-4d65df907617,Feather Complex Fire,2025-06-09,Plumas,19.4,39.8913619,-121.2897146,North,False
+3f92262b-599b-4753-a002-f514ab1e36ab,Antonio Fire,2025-06-09,Santa Clara,18.0,37.353834,-121.554371,Central,True
+a826b1bf-cb1f-4f11-9d1c-e8c6a70b9419,Windy Fire,2025-06-09,Madera,12.0,37.34,-119.327,Central,True
+b0fbc28d-1c08-45a6-9fb9-85489e5db871,Cahuilla Fire,2025-06-10,Riverside,175.0,33.540872,-116.740299,South,True
+bd1877e5-4421-4e52-b4cc-4b863f708c87,McNamara Fire,2025-06-10,Merced,43.0,37.228714,-120.457979,Central,True
+5fbb7563-7dc7-4a36-849b-400b8488a9dd,Ranch Fire,2025-06-10,San Bernardino,4205.0,34.3745,-117.1232,South,True
+a2c5a778-4896-4812-ba19-1e966a2aa253,Bethany Fire,2025-06-10,Los Angeles,8.0,34.2,-118.309,South,False
+b8f95fe9-87af-4f12-a351-4fd38ad0bae6,Table Rock Fire,2025-06-10,Siskiyou,99.0,41.716795,-122.345743,North,True
+fa5f5923-ea10-4b02-93d4-b0ed55684942,Letter Fire,2025-06-08,Plumas,15.0,39.8933,-121.287,North,True
+66bbfc0a-d8a9-4bb3-b4af-e0b891083c48,Lake Fire,2025-06-10,Kern,23.0,35.1160766223395,-119.303064743887,South,False
