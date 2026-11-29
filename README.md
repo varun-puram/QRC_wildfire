@@ -4,8 +4,6 @@ Code, data and paper for *"Half-Ancilla Quantum Reservoir Computing for Forecast
 California Wildfire Activity from Satellite and Weather Streams"*
 (V. Puram, MTSU; T. Katepalli, Viant Technology). Prepared for the Q-STRIDE workshop.
 
-The `results/` folder holds every JSON output used in the paper; the feature cache (`results/cache/`, ~100 MB) is not shipped and is rebuilt by the experiment scripts.
-
 ## Layout
 
 ```
